@@ -1,0 +1,1135 @@
+﻿route_number,api_route_code,direction,category,start_stop,end_stop,daily_trips,first_bus,last_bus
+2,2DOWN,DOWN,Standard,Shivaji Nagar,Swargate,71,05:35,21:20
+2,2UP,UP,Standard,Swargate,Shivaji Nagar,78,05:00,21:40
+2A,2ADOWN,DOWN,Standard,Shivaji Nagar,Katraj,48,06:30,21:00
+2A,2AUP,UP,Standard,Katraj,Shivaji Nagar,63,05:30,22:15
+2BRING,2BRING,RING,Ring,Swargate,Swargate,22,05:30,21:30
+3RING,3RING,RING,Ring,Swargate,Swargate,12,06:00,20:45
+4,4DOWN,DOWN,Standard,Shivaji Nagar,Swargate,83,06:15,22:20
+4,4UP,UP,Standard,Swargate,Shivaji Nagar,97,05:40,22:55
+5,5DOWN,DOWN,Standard,Pune Station Moledina Stand,Swargate,168,05:05,22:46
+5,5UP,UP,Standard,Swargate,Pune Station Moledina Stand,168,04:35,22:16
+5A,5ADOWN,DOWN,Standard,Pune Station Moledina Stand,Swargate,73,08:00,20:00
+5A,5AUP,UP,Standard,Swargate,Pune Station Moledina Stand,73,08:00,20:00
+6,6DOWN,DOWN,Standard,Pune Station Moledina Stand,Swargate,20,07:00,21:10
+6,6UP,UP,Standard,Swargate,Pune Station Moledina Stand,20,06:20,20:30
+11,11DOWN,DOWN,Standard,Pimplegurav,Marketyard Depot,50,06:25,23:30
+11,11UP,UP,Standard,Marketyard Depot,Pimplegurav,50,05:05,22:10
+11A,11ADOWN,DOWN,Standard,Kasarwadi Railway Station,Marketyard Depot,2,07:45,10:50
+11A,11AUP,UP,Standard,Marketyard Depot,Kasarwadi Railway Station,2,06:30,09:20
+11B,11BDOWN,DOWN,Standard,Dapodi Mantri Niketan,Marketyard Depot,73,08:00,20:00
+11B,11BUP,UP,Standard,Marketyard Depot,Dapodi Mantri Niketan,73,08:00,20:00
+11C,11CDOWN,DOWN,Standard,Pimplegurav,Katraj,9,06:15,20:55
+11C,11CUP,UP,Standard,Katraj,Pimplegurav,9,05:05,19:35
+12,12DOWN,DOWN,Standard,Shivaji Nagar,Upper Depot,7,06:25,21:45
+12,12UP,UP,Standard,Upper Depot,Shivaji Nagar,7,05:25,19:50
+13,13DOWN,DOWN,Standard,Shivaji Nagar,Upper Depot,79,06:15,23:50
+13,13UP,UP,Standard,Upper Depot,Shivaji Nagar,79,05:20,22:50
+13B,13BDOWN,DOWN,Standard,Khadki Railway Station,Upper Depot,73,08:00,20:00
+13B,13BUP,UP,Standard,Upper Depot,Khadki Railway Station,73,08:00,20:00
+15,15DOWN,DOWN,Standard,Dsk Vishwa,Bhekrai Nagar,50,06:40,22:45
+15,15UP,UP,Standard,Bhekrai Nagar,Dsk Vishwa,50,05:00,21:00
+15A,15ADOWN,DOWN,Standard,Dhayari S Platinum Society,Shewalewadi Depot,8,06:50,18:30
+15A,15AUP,UP,Standard,Shewalewadi Depot,Dhayari S Platinum Society,16,05:10,21:15
+16,16DOWN,DOWN,Standard,Khadakwasla IAT Gate,Shewalewadi Depot,15,06:50,21:30
+16,16UP,UP,Standard,Shewalewadi Depot,Khadakwasla IAT Gate,15,05:20,19:05
+17,17DOWN,DOWN,Standard,Narhegaon,Shivaji Nagar,48,06:00,21:20
+17,17UP,UP,Standard,Shivaji Nagar,Narhegaon,38,07:30,20:25
+17A,17ADOWN,DOWN,Standard,Narhegaon,Swargate,73,08:00,20:00
+17A,17AUP,UP,Standard,Swargate,Narhegaon,73,08:00,20:00
+17B,17BDOWN,DOWN,Standard,Shivaji Nagar,Swargate,73,08:00,20:00
+17B,17BUP,UP,Standard,Swargate,Shivaji Nagar,73,08:00,20:00
+18,18DOWN,DOWN,Standard,Sinhagad College Charvad Vasti,Swargate Natraj Stand,36,06:45,21:55
+18,18UP,UP,Standard,Swargate Natraj Stand,Sinhagad College Charvad Vasti,36,06:05,21:10
+19,19DOWN,DOWN,Standard,Swargate,Yewalewadi,38,05:20,21:45
+19,19UP,UP,Standard,Yewalewadi,Swargate,38,06:00,23:00
+19A,19ADOWN,DOWN,Standard,Swargate,Yewalewadi,9,06:00,20:00
+19A,19AUP,UP,Standard,Yewalewadi,Swargate,9,06:50,21:20
+19C,19CDOWN,DOWN,Standard,Swargate,K J Collage,73,08:00,20:00
+19C,19CUP,UP,Standard,K J Collage,Swargate,73,08:00,20:00
+21,21DOWN,DOWN,Standard,Sangvi Vasantdada Putala,Swargate,32,06:10,20:40
+21,21UP,UP,Standard,Swargate,Sangvi Vasantdada Putala,48,05:10,22:05
+21A,21ADOWN,DOWN,Standard,Sangvi Vasantdada Putala,Swargate,73,08:00,20:00
+21A,21AUP,UP,Standard,Swargate,Sangvi Vasantdada Putala,73,08:00,20:00
+22,22DOWN,DOWN,Standard,Swargate,Vadachi Wadi,6,06:10,20:35
+22,22UP,UP,Standard,Vadachi Wadi,Swargate,6,07:15,21:45
+24,24DOWN,DOWN,Standard,Maharashtra Housing Board Samta Nagar,Katraj,38,00:00,23:30
+24,24UP,UP,Standard,Katraj,Maharashtra Housing Board Samta Nagar,39,05:15,22:30
+24A,24ADOWN,DOWN,Standard,Lohegaon Haran Tale,Katraj,45,06:30,22:50
+24A,24AUP,UP,Standard,Katraj,Lohegaon Haran Tale,45,05:00,21:50
+24B,24BDOWN,DOWN,Standard,Pride World City Lohegaon,Katraj,73,08:00,20:00
+24B,24BUP,UP,Standard,Katraj,Pride World City Lohegaon,73,08:00,20:00
+24C,24CDOWN,DOWN,Standard,Lohegaon Haran Tale,Pune Station Moledina Stand,73,08:00,20:00
+24C,24CUP,UP,Standard,Pune Station Moledina Road,Lohegaon Haran Tale,73,08:00,20:00
+24D,24DDOWN,DOWN,Standard,Pune Station Moledina Stand,Katraj,73,08:00,20:00
+24D,24DUP,UP,Standard,Katraj,Pune Station Moledina Stand,73,08:00,20:00
+24M,24MDOWN,DOWN,Standard,Maharashtra Housing Board Samta Nagar,Katraj,73,08:00,20:00
+24M,24MUP,UP,Standard,Katraj,Maharashtra Housing Board Samta Nagar,73,08:00,20:00
+25,25DOWN,DOWN,Standard,Nanded City Bageshree Kalashree Society,Shivaji Nagar,6,06:30,21:50
+25,25UP,UP,Standard,Shivaji Nagar,Nanded City Bageshree Kalashree Society,6,05:30,20:20
+25A,25ADOWN,DOWN,Standard,Nanded City Bageshree Kalashree Society,Swargate,73,08:00,20:00
+25A,25AUP,UP,Standard,Swargate Natraj Stand,Nanded City Bageshree Kalashree Society,73,08:00,20:00
+26,26DOWN,DOWN,Standard,Shivaji Nagar,Dhankawadi,7,05:45,20:25
+26,26UP,UP,Standard,Dhankawadi,Shivaji Nagar,7,06:45,21:35
+27,27DOWN,DOWN,Standard,Shivaji Nagar,Bharati Vidyapeeth,12,07:15,22:15
+27,27UP,UP,Standard,Bharati Vidyapeeth,Shivaji Nagar,10,06:15,21:10
+29,29DOWN,DOWN,Standard,Alandi,Swargate,70,06:15,23:35
+29,29UP,UP,Standard,Swargate,Alandi,70,05:30,22:30
+30,30DOWN,DOWN,Standard,Ghotawade Phata,Marketyard Depot,20,06:30,23:35
+30,30UP,UP,Standard,Marketyard Depot,Ghotawade Phata,20,04:45,21:35
+34,34DOWN,DOWN,Standard,Nigdi Pawale Chowk,Aundhgaon,15,09:50,18:05
+34,34UP,UP,Standard,Aundhgaon,Nigdi Pawale Chowk,20,07:30,19:15
+35,35DOWN,DOWN,Standard,Mukai Chowk,Ma Na Pa Dengle Pul Nadikathi,90,05:45,22:50
+35,35UP,UP,Standard,Ma Na Pa Dengle Pul Nadikhathi,Mukai Chowk,90,06:25,23:15
+35ARING,35ARING,RING,Ring,Ma Na Pa Dengle Pul Nadikhathi,Ma Na Pa Dengle Pul Nadikathi,20,05:30,20:35
+35B,35BUP,UP,Standard,Ma Na Pa Dengle Pul Nadikhathi,Indira Vidhyapeeth Tathawade,73,08:00,20:00
+37,37DOWN,DOWN,Standard,Wakdewadi Navin ST Stand,Sahakar Nagar,11,06:50,21:00
+37,37UP,UP,Standard,Sahakar Nagar,Wakdewadi Navin ST Stand,9,06:10,21:50
+37A,37ADOWN,DOWN,Standard,Na Ta Wadi,Sahakar Nagar,73,08:00,20:00
+37A,37AUP,UP,Standard,Sahakar Nagar,Na Ta Wadi,73,08:00,20:00
+38,38DOWN,DOWN,Standard,Na Ta Wadi,Dhankawadi,62,06:40,23:00
+38,38UP,UP,Standard,Dhankawadi,Na Ta Wadi,62,05:50,22:00
+39,39DOWN,DOWN,Standard,Pune Station Jayprakash Stand,Dhankawadi,16,06:50,20:50
+39,39UP,UP,Standard,Dhankawadi,Pune Station Jayprakash Stand,22,06:00,21:15
+40,40DOWN,DOWN,Standard,Ganpati Matha,Swargate,7,07:20,21:15
+40,40UP,UP,Standard,Swargate,Ganpati Matha,7,06:30,19:45
+41,41DOWN,DOWN,Standard,Sangvi Vasantdada Putala,Upper Depot,2,08:35,11:45
+41,41UP,UP,Standard,Upper Depot,Sangvi Vasantdada Putala,2,07:00,10:10
+42,42DOWN,DOWN,Standard,Nigdi Bhakti Shakti,Gujarwadi Pmt Bus Stand,94,05:30,23:45
+42,42UP,UP,Standard,Gujarwadi Pmt Bus Stand,Nigdi Bhakti Shakti,95,05:05,23:45
+43,43DOWN,DOWN,Standard,Nigdi Bhakti Shakti Stand,Katraj,88,05:30,23:45
+43,43UP,UP,Standard,Katraj,Nigdi Bhakti Shakti,88,05:30,23:45
+43A,43ADOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Katraj,63,05:45,21:15
+43A,43AUP,UP,Standard,Katraj,Hinjawadi Maan Phase 3,66,05:00,21:20
+44,44DOWN,DOWN,Standard,Akurdi Railway Station,Katraj,16,06:00,20:30
+44,44UP,UP,Standard,Katraj,Akurdi Railway Station,16,07:15,22:10
+46,46DOWN,DOWN,Standard,Wagholi Kesnand Phata,Swargate,7,06:10,20:10
+46,46UP,UP,Standard,Swargate,Wagholi Kesnand Phata,8,05:00,21:20
+47,47DOWN,DOWN,Standard,Sanaswadi Nandoshi,Swargate,6,06:45,21:00
+47,47UP,UP,Standard,Swargate,Sanaswadi Nandoshi,6,05:40,19:50
+50,50DOWN,DOWN,Standard,Sinhgad,Shaniwarwada Stand,20,06:10,22:30
+50,50UP,UP,Standard,Shaniwarwada Stand,Sinhgad,16,07:35,20:55
+50A,50ADOWN,DOWN,Standard,Sinhgad,Deccan Gymkhana,73,08:00,20:00
+50A,50AUP,UP,Standard,Deccan Gymkhana,Sinhgad,73,08:00,20:00
+50B,50BDOWN,DOWN,Standard,Sinhgad,Swargate,73,08:00,20:00
+50B,50BUP,UP,Standard,Swargate Natraj Stand,Sinhgad,73,08:00,20:00
+50K,50KDOWN,DOWN,Standard,Sinhgad,Aundhgaon,73,08:00,20:00
+50K,50KUP,UP,Standard,Aundhgaon,Sinhgad,73,08:00,20:00
+50KA,50KADOWN,DOWN,Standard,Aundhgaon,Ma Na Pa Dengle Pul Nadikathi,73,08:00,20:00
+50KA,50KAUP,UP,Standard,Ma Na Pa Dengle Pul Nadikhathi,Aundhgaon,73,08:00,20:00
+50N,50NDOWN,DOWN,Standard,Sinhgad,Nigdi Bhakti Shakti Stand,73,08:00,20:00
+50N,50NUP,UP,Standard,Nigdi Bhakti Shakti Stand,Sinhgad,73,08:00,20:00
+51,51DOWN,DOWN,Standard,Dsk Vishwa,Shivaji Nagar,32,05:45,20:10
+51,51UP,UP,Standard,Shivaji Nagar,Dsk Vishwa,40,04:35,21:25
+51A,51ADOWN,DOWN,Standard,Dhayareshwar Mandir,Shivaji Nagar,73,08:00,20:00
+51A,51AUP,UP,Standard,Shivaji Nagar,Dhayareshwar Mandir,73,08:00,20:00
+52,52DOWN,DOWN,Standard,Khanapur,Swargate,32,06:45,23:30
+52,52UP,UP,Standard,Swargate,Khanapur,30,05:10,22:10
+52A,52ADOWN,DOWN,Standard,Varasgaon Goradwadi,Swargate,7,06:00,20:00
+52A,52AUP,UP,Standard,Swargate,Varasgaon Goradwadi,7,06:00,19:40
+52B,52BDOWN,DOWN,Standard,Khanapur,Marketyard Depot,73,08:00,20:00
+52B,52BUP,UP,Standard,Marketyard Depot,Khanapur,73,08:00,20:00
+52C,52CDOWN,DOWN,Standard,Osade Phata,Swargate,73,08:00,20:00
+52C,52CUP,UP,Standard,Swargate,Osade Phata,73,08:00,20:00
+52D,52DDOWN,DOWN,Standard,Ranjane Khamgaon,Swargate,73,08:00,20:00
+52D,52DUP,UP,Standard,Swargate,Ranjane Khamgaon,73,08:00,20:00
+55,55DOWN,DOWN,Standard,Shanipar Stand,Suncity,27,06:50,22:30
+55,55UP,UP,Standard,Suncity,Shanipar Stand,27,06:05,21:40
+55B,55BDOWN,DOWN,Standard,Suncity,Swargate Natraj Stand,73,08:00,20:00
+55B,55BUP,UP,Standard,Swargate Natraj Stand,Suncity,73,08:00,20:00
+57,57DOWN,DOWN,Standard,Vadgaon Budruk Stand,Pune Station Jayprakash Stand,18,06:10,19:55
+57,57UP,UP,Standard,Pune Station Jayprakash Stand,Vadgaon Budruk Stand,19,06:25,21:15
+57A,57ADOWN,DOWN,Standard,Venutai Chavan College,Pune Station Jayprakash Stand,73,08:00,20:00
+57A,57AUP,UP,Standard,Pune Station Jayprakash Stand,Venutai Chavan College,73,08:00,20:00
+57B,57BDOWN,DOWN,Standard,Suncity,Pune Station Jayprakash Stand,6,07:00,22:05
+57B,57BUP,UP,Standard,Pune Station Jayprakash Stand,Suncity,8,06:00,23:15
+58,58DOWN,DOWN,Standard,Gokhale Nagar Police Line,Shanipar Stand,36,06:10,22:50
+58,58UP,UP,Standard,Shanipar Stand,Gokhale Nagar Police Line,36,05:30,22:10
+59,59DOWN,DOWN,Standard,Niljyoti Society,Shanipar Stand,36,06:20,23:00
+59,59UP,UP,Standard,Shanipar Stand,Niljyoti Society,36,05:40,22:20
+60,60DOWN,DOWN,Standard,Ghule Nagar Vadgaon Budruk,Swargate,4,08:00,12:20
+60,60UP,UP,Standard,Swargate,Ghule Nagar Vadgaon Budruk,4,07:15,11:35
+61,61DOWN,DOWN,Standard,Sarola,Balaji Nagar Corner Satara Road,23,06:00,21:30
+61,61UP,UP,Standard,Balaji Nagar Corner Satara Road,Sarola,23,05:30,21:30
+62,62DOWN,DOWN,Standard,Sangamwadi Phata,Upper Depot,73,08:00,20:00
+62,62UP,UP,Standard,Upper Depot,Sangamwadi Phata,73,08:00,20:00
+64,64DOWN,DOWN,Standard,Nda 10 No. Gate,Bhekrai Nagar,64,06:10,23:45
+64,64UP,UP,Standard,Bhekrai Nagar,Nda 10 No. Gate,64,04:35,21:45
+64A,64ADOWN,DOWN,Standard,Adityanagar Garden City Dnyaneshwari Garden,Shewalewadi Depot,12,06:40,19:25
+64A,64AUP,UP,Standard,Shewalewadi Depot,Adityanagar Garden City Dnyaneshwari Garden,24,05:00,21:55
+64M,64MDOWN,DOWN,Standard,Ganpati Matha,Hadapsar Gadital,3,10:45,17:45
+64M,64MUP,UP,Standard,Hadapsar Gadital,Ganpati Matha,4,09:15,19:50
+65,65DOWN,DOWN,Standard,Yavat,Hadapsar Gadital Solapur Road,73,08:00,20:00
+65,65UP,UP,Standard,Hadapsar Gadital Solapur Road,Yavat,73,08:00,20:00
+65A,65ADOWN,DOWN,Standard,Patas,Hadapsar Gadital Solapur Road,28,05:50,19:20
+65A,65AUP,UP,Standard,Hadapsar Gadital Solapur Road,Patas,53,04:50,22:15
+66,66DOWN,DOWN,Standard,Thakarwadi,Marketyard Depot,4,06:35,16:15
+66,66UP,UP,Standard,Marketyard Depot,Thakarwadi,4,08:45,15:25
+66A,66ADOWN,DOWN,Standard,Thakarwadi,Deccan Gymkhana,73,08:00,20:00
+66A,66AUP,UP,Standard,Deccan Gymkhana,Thakarwadi,73,08:00,20:00
+67,67DOWN,DOWN,Standard,Uruli Kanchan,Hadapsar Gadital Solapur Road,26,06:00,21:30
+67,67UP,UP,Standard,Hadapsar Gadital Solapur Road,Uruli Kanchan,36,05:00,22:30
+67A,67ADOWN,DOWN,Standard,Uruli Kanchan,Swargate,14,06:00,20:30
+67A,67AUP,UP,Standard,Swargate,Uruli Kanchan,15,05:10,18:45
+67C,67CDOWN,DOWN,Standard,Uruli Railway Station,Hadapsar Gadital Solapur Road,73,08:00,20:00
+67C,67CUP,UP,Standard,Hadapsar Gadital Solapur Road,Uruli Railway Station,73,08:00,20:00
+67D,67DDOWN,DOWN,Standard,Mhatobachi Alandi,Hadapsar Gadital Solapur Road,73,08:00,20:00
+67D,67DUP,UP,Standard,Hadapsar Gadital Solapur Road,Mhatobachi Alandi,73,08:00,20:00
+68,68DOWN,DOWN,Standard,Upper Depot,Sutardara,2,07:40,09:40
+68,68UP,UP,Standard,Sutardara,Upper Depot,2,08:40,10:45
+69,69DOWN,DOWN,Standard,Ghotawadegaon,Marketyard Depot,6,06:30,19:45
+69,69UP,UP,Standard,Marketyard Depot,Ghotawadegaon,8,05:50,20:15
+69A,69ADOWN,DOWN,Standard,Mugawade,Marketyard Depot,73,08:00,20:00
+69A,69AUP,UP,Standard,Marketyard Depot,Mugawade,73,08:00,20:00
+70,70DOWN,DOWN,Standard,Mulshi Gaon,Marketyard Depot,7,06:20,21:30
+70,70UP,UP,Standard,Marketyard Depot,Mulshi Gaon,7,06:30,20:50
+71RING,71RING,RING,Ring,Kothrud Depot,Kothrud Depot,52,05:30,21:50
+72,72DOWN,DOWN,Standard,Nda 10 No. Gate,Sukhsagar Nagar,12,07:10,21:45
+72,72UP,UP,Standard,Sukhsagar Nagar,Nda 10 No. Gate,12,06:00,20:00
+72A,72ADOWN,DOWN,Standard,Ganpati Matha,Sukhsagar Nagar,73,08:00,20:00
+72A,72AUP,UP,Standard,Sukhsagar Nagar,Ganpati Matha,73,08:00,20:00
+73,73DOWN,DOWN,Standard,Gada Modi Chowk Khamgaon,Hadapsar Gadital Solapur Road,4,06:50,20:10
+73,73UP,UP,Standard,Hadapsar Gadital Solapur Road,Gada Modi Chowk Khamgaon,4,05:15,18:25
+74,74DOWN,DOWN,Standard,Paud Shashkiy Vishram Gruh,Chinchwadgaon,4,08:00,21:20
+74,74UP,UP,Standard,Chinchwadgaon,Paud Shashkiy Vishram Gruh,4,06:25,19:40
+76,76DOWN,DOWN,Standard,Galinde Path,Ma Na Pa Congress Bhavan,3,08:00,11:00
+76,76UP,UP,Standard,Ma Na Pa Congress Bhavan,Galinde Path,3,08:45,11:45
+77,77DOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Ganpati Matha,8,05:00,19:20
+77,77UP,UP,Standard,Ganpati Matha,Hinjawadi Maan Phase 3,8,06:40,21:35
+78,78DOWN,DOWN,Standard,Nda 10 No. Gate,Marketyard Depot,2,09:40,13:00
+78,78UP,UP,Standard,Marketyard Depot,Nda 10 No. Gate,2,08:15,11:20
+79,79DOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Deccan Gymkhana,8,05:45,20:20
+79,79UP,UP,Standard,Deccan Gymkhana,Hinjawadi Maan Phase 3,8,07:20,22:15
+80A,80ADOWN,DOWN,Standard,Rahul Park,Ma Na Pa Congress Bhavan,73,08:00,20:00
+80A,80AUP,UP,Standard,Ma Na Pa Congress Bhavan,Aditya Garden City,73,08:00,20:00
+80RING,80RING,RING,Ring,Ma Na Pa Congress Bhavan,Ma Na Pa Congress Bhavan,6,07:25,20:00
+81,81DOWN,DOWN,Standard,Pune Station Moledina Stand,Kumbare Park,2,09:10,11:25
+81,81UP,UP,Standard,Kumbare Park,Pune Station Moledina Stand,2,08:15,10:15
+82ARING,82ARING,RING,Ring,Kothrud Stand,Nda 10 No. Gate,73,08:00,20:00
+82B,82BDOWN,DOWN,Standard,Kothrud Stand,Nda 10 No. Gate,73,08:00,20:00
+82B,82BUP,UP,Standard,Nda 10 No. Gate,Kothrud Stand,73,08:00,20:00
+82RING,82RING,RING,Ring,Nda 10 No. Gate,Nda 10 No. Gate,102,00:00,23:45
+83,83DOWN,DOWN,Standard,Alandi,Nda 10 No. Gate,4,05:40,19:35
+83,83UP,UP,Standard,Nda 10 No. Gate,Alandi,6,05:10,21:40
+83A,83ADOWN,DOWN,Standard,Alandi,Kothrud Stand,73,08:00,20:00
+84,84DOWN,DOWN,Standard,Mhasoba Mandir Kharawade,Deccan Gymkhana,7,05:45,21:45
+84,84UP,UP,Standard,Deccan Gymkhana,Mhasoba Mandir Kharawade,10,05:30,21:45
+84A,84ADOWN,DOWN,Standard,Sangrun,Deccan Gymkhana,6,06:35,21:35
+84A,84AUP,UP,Standard,Deccan Gymkhana,Sangrun,5,05:20,18:10
+84AC,84ACUP,UP,Standard,Kothrud Stand,Sangrun,73,08:00,20:00
+84B,84BDOWN,DOWN,Standard,Mhasoba Mandir Kharawade,Kothrud Stand,73,08:00,20:00
+85,85DOWN,DOWN,Standard,Khadewadi,Ma Na Pa Congress Bhavan,4,07:00,18:50
+85,85UP,UP,Standard,Ma Na Pa Congress Bhavan,Khadewadi,4,06:05,17:05
+85A,85ADOWN,DOWN,Standard,Khadewadi,Kothrud Stand,73,08:00,20:00
+85A,85AUP,UP,Standard,Kothrud Stand,Khadewadi,73,08:00,20:00
+85B,85BDOWN,DOWN,Standard,Ganpati Matha,Ma Na Pa Congress Bhavan,73,08:00,20:00
+85B,85BUP,UP,Standard,Ma Na Pa Congress Bhavan,Ganpati Matha,73,08:00,20:00
+86,86DOWN,DOWN,Standard,Paud St Stand,Deccan Gymkhana,13,06:10,21:45
+86,86UP,UP,Standard,Deccan Gymkhana,Paud St Stand,14,05:40,20:00
+87,87DOWN,DOWN,Standard,Sutarwadi Depot,Deccan Gymkhana,22,06:45,23:20
+87,87UP,UP,Standard,Deccan Gymkhana,Sutarwadi Depot,22,05:50,21:20
+87A,87ADOWN,DOWN,Standard,Zilla Parishad School Chande,Deccan Gymkhana,38,07:10,22:55
+87A,87AUP,UP,Standard,Deccan Gymkhana,Zilla Parishad School Chande,48,06:00,23:15
+87B,87BDOWN,DOWN,Standard,Sutarwadi Depot,Deccan Gymkhana,73,08:00,20:00
+87B,87BUP,UP,Standard,Deccan Gymkhana,Sutarwadi Depot,73,08:00,20:00
+87C,87CDOWN,DOWN,Standard,Hmr Company,Deccan Gymkhana,73,08:00,20:00
+87C,87CUP,UP,Standard,Deccan Gymkhana,Hmr Company,73,08:00,20:00
+87D,87DDOWN,DOWN,Standard,Symbiosis University Hospital,Deccan Gymkhana,73,08:00,20:00
+87D,87DUP,UP,Standard,Deccan Gymkhana,Symbiosis University Hospital,73,08:00,20:00
+87E,87EDOWN,DOWN,Standard,Mhalunge Phata Corner,Deccan Gymkhana,73,08:00,20:00
+87E,87EUP,UP,Standard,Deccan Gymkhana,Mhalunge Corner,73,08:00,20:00
+90,90DOWN,DOWN,Standard,Gokhale Nagar Police Line,Katraj,11,07:05,21:30
+90,90UP,UP,Standard,Katraj,Gokhale Nagar Police Line,13,06:00,20:50
+90A,90ADOWN,DOWN,Standard,Gokhale Nagar Police Line,Padmawati,73,08:00,20:00
+90B,90BDOWN,DOWN,Standard,Padmawati,Katraj,73,08:00,20:00
+91,91DOWN,DOWN,Standard,Isha Nagari,Ma Na Pa Congress Bhavan,5,09:25,19:00
+91,91UP,UP,Standard,Ma Na Pa Congress Bhavan,Isha Nagari,6,08:30,19:55
+92,92DOWN,DOWN,Standard,Venutai Chavan College,Kothrud Depot,2,08:00,10:20
+92,92UP,UP,Standard,Kothrud Depot,Venutai Chavan College,2,07:00,09:10
+94,94DOWN,DOWN,Standard,Pune Station Moledina Stand,Matalwadi Bhugaon,42,06:20,23:40
+94,94UP,UP,Standard,Matalwadi Bhugaon,Pune Station Moledina Stand,42,05:35,21:50
+94A,94ADOWN,DOWN,Standard,Pune Station Moledina Stand,Kothrud Depot,73,08:00,20:00
+94A,94AUP,UP,Standard,Kothrud Depot,Pune Station Moledina Stand,73,08:00,20:00
+94B,94BDOWN,DOWN,Standard,Kothrud Depot,Matalwadi Bhugaon,73,08:00,20:00
+94B,94BUP,UP,Standard,Matalwadi Bhugaon,Kothrud Depot,73,08:00,20:00
+94C,94CDOWN,DOWN,Standard,Deccan Gymkhana,Sky Eye Manas Lake City Bhukum,13,06:25,22:30
+94C,94CUP,UP,Standard,Sky Eye Manas Lake City Bhukum,Deccan Gymkhana,16,05:45,22:35
+94D,94DDOWN,DOWN,Standard,Kothrud Depot,Sky Eye Manas Lake City Bhukum,73,08:00,20:00
+94D,94DUP,UP,Standard,Sky Eye Manas Lake City Bhukum,Kothrud Depot,73,08:00,20:00
+94M,94MDOWN,DOWN,Standard,Pune Station Moledina Stand,Kothrud Depot,73,08:00,20:00
+94M,94MUP,UP,Standard,Kothrud Depot,Pune Station Moledina Stand,73,08:00,20:00
+95,95DOWN,DOWN,Standard,PVPIT College Bawdhan,Deccan Gymkhana,5,08:30,18:00
+95,95UP,UP,Standard,Deccan Gymkhana,PVPIT College Bawdhan,7,07:10,18:50
+95A,95ADOWN,DOWN,Standard,Matalwadi Bhugaon,Deccan Gymkhana,73,08:00,20:00
+95A,95AUP,UP,Standard,Deccan Gymkhana,Matalwadi Bhugaon,73,08:00,20:00
+96,96DOWN,DOWN,Standard,Nilkantheshwar Paitha Jambali,Swargate,1,10:00,10:00
+96,96UP,UP,Standard,Swargate,Nilkantheshwar Paitha Jambali,2,07:30,14:00
+97,97DOWN,DOWN,Standard,Sahakar Nagar,Ganpati Matha,2,09:45,12:00
+97,97UP,UP,Standard,Ganpati Matha,Sahakar Nagar,2,08:35,10:50
+98,98DOWN,DOWN,Standard,Kesnand Phata Wagholi,Ganpati Matha,75,00:00,23:40
+98,98UP,UP,Standard,Ganpati Matha,Wagholi Kesnand Phata,75,05:00,23:15
+98A,98ADOWN,DOWN,Standard,Pune Station Moledina Stand,Ganpati Matha,73,08:00,20:00
+98A,98AUP,UP,Standard,Ganpati Matha,Pune Station Moledina Stand,73,08:00,20:00
+98B,98BDOWN,DOWN,Standard,Kesnand Phata Wagholi,Ma Na Pa Shramik Bhavan,73,08:00,20:00
+98B,98BUP,UP,Standard,Ma Na Pa Shramik Bhavan,Wagholi Kesnand Phata,73,08:00,20:00
+99,99DOWN,DOWN,Standard,Kekan Gas,Kothrud Depot,63,06:00,22:15
+99,99UP,UP,Standard,Kothrud Depot,Kekan Gas,67,05:00,21:00
+99A,99ADOWN,DOWN,Standard,Deccan Gymkhana,Kothrud Depot,73,08:00,20:00
+99A,99AUP,UP,Standard,Kothrud Depot,Deccan Gymkhana,73,08:00,20:00
+99B,99BDOWN,DOWN,Standard,Kekan Gas,Kothrud Depot,73,08:00,20:00
+99B,99BUP,UP,Standard,Kothrud Depot,Kekan Gas,73,08:00,20:00
+100,100DOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Ma Na Pa Dengle Pul Nadikathi,40,06:00,21:40
+100,100UP,UP,Standard,Ma Na Pa Dengle Pul Nadikhathi,Hinjawadi Maan Phase 3,60,04:45,23:35
+100A,100ADOWN,DOWN,Standard,Blue Ritz Society Circle,Ma Na Pa Dengle Pul Nadikathi,73,08:00,20:00
+100A,100AUP,UP,Standard,Ma Na Pa Dengle Pul Nadikhathi,Blue Ritz Society Circle,73,08:00,20:00
+100C,100CDOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Radha Hotel,73,08:00,20:00
+100C,100CUP,UP,Standard,Radha Hotel,Hinjawadi Maan Phase 3,73,08:00,20:00
+101,101DOWN,DOWN,Standard,Deccan Gymkhana,Yewalewadi,5,07:50,21:05
+101,101UP,UP,Standard,Yewalewadi,Deccan Gymkhana,5,06:30,19:15
+103,103DOWN,DOWN,Standard,Kothrud Depot,Katraj,49,05:35,21:25
+103,103UP,UP,Standard,Katraj,Kothrud Depot,56,05:35,22:40
+103A,103ADOWN,DOWN,Standard,Mit Collage,Katraj,73,08:00,20:00
+103A,103AUP,UP,Standard,Katraj,Mit Collage,73,08:00,20:00
+103M,103MDOWN,DOWN,Standard,Kothrud Depot,Katraj,2,10:40,13:15
+103M,103MUP,UP,Standard,Katraj,Kothrud Depot,2,09:15,12:00
+104,104DOWN,DOWN,Standard,Dsk Vishwa,Shivaji Nagar,22,07:00,22:55
+104,104UP,UP,Standard,Shivaji Nagar,Dsk Vishwa,22,05:50,21:45
+104A,104ADOWN,DOWN,Standard,Suncity,Shivaji Nagar,4,07:30,18:50
+104A,104AUP,UP,Standard,Shivaji Nagar,Suncity,6,06:20,20:40
+105,105DOWN,DOWN,Standard,Medi Point,Deccan Gymkhana,7,06:15,22:10
+105,105UP,UP,Standard,Deccan Gymkhana,Medi Point,7,05:30,21:00
+106,106DOWN,DOWN,Standard,Narhegaon,Deccan Gymkhana,8,06:30,21:45
+106,106UP,UP,Standard,Deccan Gymkhana,Narhegaon,8,05:30,20:50
+107,107DOWN,DOWN,Standard,Pimplegurav,Ganpati Matha,5,06:20,19:40
+107,107UP,UP,Standard,Ganpati Matha,Pimplegurav,5,05:15,17:30
+108,108DOWN,DOWN,Standard,Pune Station Moledina Road,Sutardara,4,08:30,16:25
+108,108UP,UP,Standard,Sutardara,Pune Station Moledina Stand,5,07:40,17:30
+109ARING,109ARING,RING,Ring,Kothrud Depot,Ma Na Pa Main Gate,73,08:00,20:00
+109BRING,109BRING,RING,Ring,Ma Na Pa Main Gate,Kothrud Depot,73,08:00,20:00
+109RING,109RING,RING,Ring,Ma Na Pa Main Gate,Ma Na Pa Main Gate,50,05:50,22:45
+110ARING,110ARING,RING,Ring,Kothrud Depot,Ma Na Pa Congress Bhavan,73,08:00,20:00
+110BRING,110BRING,RING,Ring,Ma Na Pa Congress Bhavan,Kothrud Depot,73,08:00,20:00
+110RING,110RING,RING,Ring,Ma Na Pa Congress Bhavan,Ma Na Pa Congress Bhavan,59,05:40,23:30
+111,111DOWN,DOWN,Standard,Ma Na Pa Congress Bhavan,Bhekrai Nagar,73,08:00,20:00
+111,111UP,UP,Standard,Bhekrai Nagar,Ma Na Pa Congress Bhavan,73,08:00,20:00
+111M,111MDOWN,DOWN,Standard,Ma Na Pa Congress Bhavan,Bhekrai Nagar,5,05:40,18:20
+111M,111MUP,UP,Standard,Bhekrai Nagar,Ma Na Pa Congress Bhavan,5,07:10,19:50
+111RING,111RING,RING,Ring,Bhekrai Nagar,Bhekrai Nagar,30,05:00,22:45
+112,112DOWN,DOWN,Standard,New India School Bavdhan Uttamnagar,Swargate,73,08:00,20:00
+112,112UP,UP,Standard,Swargate,New India School Bavdhan Uttamnagar,73,08:00,20:00
+112A,112ADOWN,DOWN,Standard,New India School Bavdhan Uttamnagar,Kothrud Depot,73,08:00,20:00
+112A,112AUP,UP,Standard,Kothrud Depot,New India School Bavdhan Uttamnagar,73,08:00,20:00
+113,113DOWN,DOWN,Standard,Sangvi Vasantdada Putala,Vasant Talkies,10,06:20,22:25
+113,113UP,UP,Standard,Vasant Talkies,Sangvi Vasantdada Putala,10,05:35,21:40
+114,114DOWN,DOWN,Standard,Bajirao Padale Chowk Mhalunge,Ma Na Pa Main Gate,54,05:45,21:25
+114,114UP,UP,Standard,Ma Na Pa Main Gate,Bajirao Padale Chowk Mhalunge,73,04:55,22:20
+115,115DOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Pune Station Moledina Stand,54,04:30,21:45
+115,115UP,UP,Standard,Pune Station Moledina Stand,Hinjawadi Maan Phase 3,52,04:50,23:35
+117,117DOWN,DOWN,Standard,Dhayareshwar Mandir,Swargate Natraj Stand,79,00:10,23:55
+117,117UP,UP,Standard,Swargate Natraj Stand,Dhayareshwar Mandir,79,00:00,23:50
+117B,117BDOWN,DOWN,Standard,Raikarmala,Swargate Natraj Stand,73,08:00,20:00
+117B,117BUP,UP,Standard,Swargate Natraj Stand,Raikarmala,73,08:00,20:00
+117D,117DDOWN,DOWN,Standard,Jadhav Nagar Shingad Road,Swargate Natraj Stand,73,08:00,20:00
+117D,117DUP,UP,Standard,Swargate Natraj Stand,Jadhavwadi Khadakwasla Road,73,08:00,20:00
+118,118UP,UP,Standard,Swargate Natraj Stand,Vadgaon Budruk Stand,46,05:35,22:40
+118A,118ADOWN,DOWN,Standard,Suncity,Swargate Natraj Stand,7,07:30,18:00
+118A,118AUP,UP,Standard,Swargate Natraj Stand,Suncity,8,07:00,18:45
+118B,118BDOWN,DOWN,Standard,Venutai Chavan College,Swargate Natraj Stand,73,08:00,20:00
+118B,118BUP,UP,Standard,Swargate Natraj Stand,Venutai Chavan College,73,08:00,20:00
+118C,118CDOWN,DOWN,Standard,Nanded City Bageshree Kalashree Society,Swargate,73,08:00,20:00
+118C,118CUP,UP,Standard,Swargate,Nanded City Bageshree Kalashree Society,73,08:00,20:00
+118D,118DDOWN,DOWN,Standard,Sinhagad College Charvad Vasti,Swargate Natraj Stand,73,08:00,20:00
+118D,118DUP,UP,Standard,Swargate Natraj Stand,Sinhagad College Charvad Vasti,73,08:00,20:00
+119,119DOWN,DOWN,Standard,Alandi,Ma Na Pa Daphale Garage,56,06:00,20:30
+119,119UP,UP,Standard,Ma Na Pa Daphale Garage,Alandi,82,05:20,23:20
+119A,119ADOWN,DOWN,Standard,Charholigaon,Ma Na Pa Daphale Garage,5,06:00,19:30
+119A,119AUP,UP,Standard,Ma Na Pa Daphale Garage,Charholigaon,5,08:10,21:20
+120,120DOWN,DOWN,Standard,Endurance Systems Chakan Mahalunge,Bhosari Chakan Road,21,06:45,19:40
+120,120UP,UP,Standard,Bhosari Chakan Road,Endurance Systems Chakan Mahalunge,35,05:15,21:40
+121,121DOWN,DOWN,Standard,Bhosari Terminal,Ma Na Pa Main Stand,76,05:50,22:00
+121,121UP,UP,Standard,Ma Na Pa Main Stand,Bhosari Terminal,77,05:00,21:05
+122,122DOWN,DOWN,Standard,Chinchwadgaon,Ma Na Pa Main Stand,18,05:35,20:50
+122,122UP,UP,Standard,Ma Na Pa Main Stand,Chinchwadgaon,15,06:45,22:05
+122A,122AUP,UP,Standard,Ma Na Pa Main Stand,Chinchwadgaon,73,08:00,20:00
+123,123DOWN,DOWN,Standard,Nigdi Bhakti Shakti,Ma Na Pa Main Stand,50,05:30,22:45
+123,123UP,UP,Standard,Ma Na Pa Main Stand,Nigdi Bhakti Shakti,50,05:40,23:20
+124,124DOWN,DOWN,Standard,Neilsoft Company infosys Phase 3,Aundhgaon,4,08:00,18:05
+124,124UP,UP,Standard,Aundhgaon,Neilsoft Company infosys Phase 3,6,06:50,19:20
+126,126DOWN,DOWN,Standard,Pimple Nilakh,Bopkhel,33,06:00,22:45
+126,126UP,UP,Standard,Bopkhel,Pimple Nilakh,40,05:20,22:50
+126A,126ADOWN,DOWN,Standard,Khadki Bazar,Bopkhel,73,08:00,20:00
+126A,126AUP,UP,Standard,Bopkhel,Khadki Bazar,73,08:00,20:00
+126D,126DDOWN,DOWN,Standard,Pimple Nilakh,Khadki Bazar,73,08:00,20:00
+126D,126DUP,UP,Standard,Khadki Bazar,Pimple Nilakh,73,08:00,20:00
+126E,126EDOWN,DOWN,Standard,Sangvi Vasantdada Putala,Bopkhel,73,08:00,20:00
+126E,126EUP,UP,Standard,Bopkhel,Sangvi Vasantdada Putala,73,08:00,20:00
+128,128DOWN,DOWN,Standard,Hadapsar Railway Station Mundhwa,Pune Station Moledina Stand,30,04:30,22:25
+128,128UP,UP,Standard,Pune Station Moledina Stand,Hadapsar Railway Station Mundhwa,30,04:00,21:40
+130,130DOWN,DOWN,Standard,Swargate,Narhegaon,55,05:45,23:50
+130,130UP,UP,Standard,Narhegaon,Swargate,54,05:25,23:00
+130A,130ADOWN,DOWN,Standard,Katraj,Narhegaon,73,08:00,20:00
+130A,130AUP,UP,Standard,Narhegaon,Katraj,73,08:00,20:00
+130B,130BDOWN,DOWN,Standard,Swargate,Swami Narayan Mandir Ambegaon Khurd,73,08:00,20:00
+130B,130BUP,UP,Standard,Swami Narayan Mandir Ambegaon Khurd,Swargate,73,08:00,20:00
+130C,130CDOWN,DOWN,Standard,Katraj,Swami Narayan Mandir Ambegaon Khurd,73,08:00,20:00
+130C,130CUP,UP,Standard,Swami Narayan Mandir Ambegaon Khurd,Katraj,73,08:00,20:00
+131,131DOWN,DOWN,Standard,Golegaon Gram Panchayat,Ma Na Pa Dengle Pul Nadikhathi,5,06:35,19:15
+131,131UP,UP,Standard,Ma Na Pa Dengle Pul Nadikathi,Golegaon Gram Panchayat,5,07:55,21:15
+132,132DOWN,DOWN,Standard,Shubham Society Nagar Road,Ma Na Pa Shramik Bhavan,15,06:15,22:10
+132,132UP,UP,Standard,Ma Na Pa Shramik Bhavan,Shubham Society Nagar Road,15,05:25,21:10
+133,133DOWN,DOWN,Standard,Anand Park Vadgaon Sheri Road,Ma Na Pa Shramik Bhavan,34,06:15,21:50
+133,133UP,UP,Standard,Ma Na Pa Shramik Bhavan,Anand Park Vadgaon Sheri Road,35,05:25,23:20
+133A,133ADOWN,DOWN,Standard,Columbia Hospital,Ma Na Pa Shramik Bhavan,46,06:20,22:00
+133A,133AUP,UP,Standard,Ma Na Pa Shramik Bhavan,Columbia Hospital,47,05:15,23:50
+135,135DOWN,DOWN,Standard,Ranjangaon Sandas,Ma Na Pa Shramik Bhavan,3,06:45,16:00
+135,135UP,UP,Standard,Ma Na Pa Shramik Bhavan,Ranjangaon Sandas,3,09:15,17:45
+135A,135ADOWN,DOWN,Standard,Ranjangaon Sandas,Kesnand Phata Wagholi,73,08:00,20:00
+135A,135AUP,UP,Standard,Wagholi Kesnand Phata,Ranjangaon Sandas,73,08:00,20:00
+136,136DOWN,DOWN,Standard,Vadegaon,Kesnand Phata Wagholi,9,06:40,21:10
+136,136UP,UP,Standard,Wagholi Kesnand Phata,Vadegaon,11,06:00,21:55
+137,137DOWN,DOWN,Standard,Pargaon Salu Malu,Ma Na Pa Shramik Bhavan,11,06:00,22:00
+137,137UP,UP,Standard,Ma Na Pa Shramik Bhavan,Pargaon Salu Malu,9,05:00,18:50
+137A,137ADOWN,DOWN,Standard,Pargaon Salu Malu,Kesnand Phata Wagholi,73,08:00,20:00
+137A,137AUP,UP,Standard,Wagholi Kesnand Phata,Pargaon Salu Malu,73,08:00,20:00
+138,138DOWN,DOWN,Standard,Bakori Gaon,Kesnand Phata Wagholi,22,06:30,22:25
+138,138UP,UP,Standard,Kesnand Phata Wagholi,Bakori Gaon,22,05:15,21:50
+138A,138ADOWN,DOWN,Standard,Bakori Gaon,Hadapsar Gadital,73,08:00,20:00
+138A,138AUP,UP,Standard,Hadapsar Gadital,Bakori Gaon,73,08:00,20:00
+139,139DOWN,DOWN,Standard,Nigdi Bhakti Shakti,Shewalewadi Depot,35,04:35,21:35
+139,139UP,UP,Standard,Shewalewadi Depot,Nigdi Bhakti Shakti,35,06:50,23:50
+139A,139ADOWN,DOWN,Standard,Nigdi Bhakti Shakti Stand,Bhekrai Nagar,37,06:50,23:50
+139A,139AUP,UP,Standard,Bhekrai Nagar,Nigdi Bhakti Shakti Stand,38,04:35,21:35
+140,140DOWN,DOWN,Standard,Pune Station Jayprakash Stand,Upper Depot,67,06:15,23:00
+140,140UP,UP,Standard,Upper Depot,Pune Station Jayprakash Stand,66,05:15,22:00
+140A,140ADOWN,DOWN,Standard,Pune Station Jayprakash Stand,Katraj Kondhwa Road,2,10:05,13:00
+140A,140AUP,UP,Standard,Katraj Kondhwa Road,Pune Station Jayprakash Stand,2,08:50,11:45
+141,141DOWN,DOWN,Standard,Pune Station Jayprakash Stand,Kumar Pruthvi Kondhwa,8,07:20,20:30
+141,141UP,UP,Standard,Kumar Pruthvi Kondhwa,Pune Station Jayprakash Stand,8,06:30,19:00
+142,142DOWN,DOWN,Standard,Ghotawade Phata,Pune Station Moledina Stand,4,06:55,16:30
+142,142UP,UP,Standard,Pune Station Depot,Ghotawade Phata,7,05:20,18:45
+142A,142ADOWN,DOWN,Standard,Ghotawadegaon,Pune Station Moledina Stand,2,07:45,18:00
+142A,142AUP,UP,Standard,Pune Station Depot,Ghotawadegaon,4,06:10,20:15
+143,143DOWN,DOWN,Standard,Pune Station Moledina Stand,Galinde Path,24,06:15,22:30
+143,143UP,UP,Standard,Galinde Path,Pune Station Moledina Stand,25,04:45,21:20
+144,144DOWN,DOWN,Standard,Pune Station Moledina Stand,Nda 10 No. Gate,29,06:00,23:30
+144,144UP,UP,Standard,Nda 10 No. Gate,Pune Station Moledina Stand,29,04:00,22:00
+144A,144ADOWN,DOWN,Standard,Pune Station Moledina Stand,Aditya Garden City,6,07:05,21:15
+144A,144AUP,UP,Standard,Aditya Garden City,Pune Station Moledina Stand,6,06:10,19:55
+144AC,144ACDOWN,DOWN,Standard,Kothrud Stand,Aditya Garden City,73,08:00,20:00
+144AC,144ACUP,UP,Standard,Aditya Garden City,Kothrud Stand,73,08:00,20:00
+144B,144BDOWN,DOWN,Standard,Kothrud Stand,Nda 10 No. Gate,73,08:00,20:00
+144B,144BUP,UP,Standard,Nda 10 No. Gate,Kothrud Stand,73,08:00,20:00
+144K,144KDOWN,DOWN,Standard,Pune Station Moledina Stand,Gujarat Colony,3,08:45,13:15
+144K,144KUP,UP,Standard,Gujarat Colony,Pune Station Moledina Stand,3,07:50,12:15
+145,145DOWN,DOWN,Standard,Sutarwadi Depot,Pune Station Depot,6,08:35,22:00
+145,145UP,UP,Standard,Pune Station Depot,Sutarwadi Depot,6,07:30,20:50
+146,146DOWN,DOWN,Standard,Gokhale Nagar Police Line,Pune Station Jayprakash Stand,30,06:15,23:00
+146,146UP,UP,Standard,Pune Station Jayprakash Stand,Gokhale Nagar Police Line,30,05:30,22:10
+147,147DOWN,DOWN,Standard,Nhavi Sandas,Ma Na Pa Shramik Bhavan,2,06:45,11:00
+147,147UP,UP,Standard,Ma Na Pa Shramik Bhavan,Nhavi Sandas,1,09:05,09:05
+148,148DOWN,DOWN,Standard,Pimplegurav,Shewalewadi Depot,27,06:30,18:50
+148,148UP,UP,Standard,Shewalewadi Depot,Pimplegurav,56,05:05,21:25
+148A,148ADOWN,DOWN,Standard,Bhosari Terminal,Bhekrai Nagar,17,07:40,18:30
+148A,148AUP,UP,Standard,Bhekrai Nagar,Bhosari Terminal,24,05:45,21:00
+148AB,148ABDOWN,DOWN,Standard,Bhosari Terminal,Bhekrai Nagar,73,08:00,20:00
+148AB,148ABUP,UP,Standard,Bhekrai Nagar,Bhosari Terminal,73,08:00,20:00
+149,149DOWN,DOWN,Standard,Nigdi Bhakti Shakti Stand,Hadapsar Gadital,84,05:30,23:45
+149,149UP,UP,Standard,Hadapsar Gadital,Nigdi Bhakti Shakti Stand,77,04:30,22:45
+151,151DOWN,DOWN,Standard,Alandi,Pune Station Moledina Stand,55,00:10,23:40
+151,151UP,UP,Standard,Pune Station Moledina Stand,Alandi,52,05:00,23:10
+151A,151ADOWN,DOWN,Standard,Charholigaon,Alandi,73,08:00,20:00
+151A,151AUP,UP,Standard,Alandi,Charholigaon,73,08:00,20:00
+151B,151BDOWN,DOWN,Standard,Alandi,DY Patil College Lohagaon,73,08:00,20:00
+151B,151BUP,UP,Standard,DY Patil College Lohagaon,Alandi,73,08:00,20:00
+152,152DOWN,DOWN,Standard,Lohegaon,Ma Na Pa Daphale Garage,35,06:10,21:55
+152,152UP,UP,Standard,Ma Na Pa Daphale Garage,Dimond Water Park,38,05:00,21:30
+152D,152DDOWN,DOWN,Standard,Dimond Water Park,Ma Na Pa Daphale Garage,73,08:00,20:00
+152D,152DUP,UP,Standard,Ma Na Pa Daphale Garage,Dimond Water Park,73,08:00,20:00
+153,153DOWN,DOWN,Standard,Alandi,Kharadi Gaon,6,06:00,19:30
+153,153UP,UP,Standard,Kharadi Gaon,Alandi,4,09:30,18:00
+154,154DOWN,DOWN,Standard,Dimond Water Park,Pune Station Moledina Stand,34,05:15,22:00
+154,154UP,UP,Standard,Pune Station Moledina Stand,Dimond Water Park,34,06:30,23:30
+155,155DOWN,DOWN,Standard,Dimond Water Park,Pune Station Moledina Stand,35,05:00,22:15
+155,155UP,UP,Standard,Pune Station Moledina Stand,Dimond Water Park,35,06:15,23:45
+156,156DOWN,DOWN,Standard,Kharadi Bypass,Hadapsar Gadital,73,08:00,20:00
+156,156UP,UP,Standard,Hadapsar Gadital,Kharadi Bypass,73,08:00,20:00
+156A,156ADOWN,DOWN,Standard,Hadapsar Railway Station Mundhwa,Hadapsar Gadital,73,08:00,20:00
+156A,156AUP,UP,Standard,Hadapsar Gadital,Hadapsar Railway Station Mundhwa,73,08:00,20:00
+157,157DOWN,DOWN,Standard,JSPM Vidhyapith Wagholi,Ma Na Pa Shramik Bhavan,6,08:00,17:00
+157,157UP,UP,Standard,Ma Na Pa Shramik Bhavan,JSPM Vidhyapith Wagholi,9,06:50,19:05
+158,158DOWN,DOWN,Standard,Prime City Charholi,Ma Na Pa Dengle Pul Nadikathi,53,05:00,22:10
+158,158UP,UP,Standard,Ma Na Pa Dengle Pul Nadikhathi,Prime City Charholi,53,06:20,23:35
+158A,158ADOWN,DOWN,Standard,Dimond Water Park,Ma Na Pa Dengle Pul Nadikathi,4,07:30,21:25
+158A,158AUP,UP,Standard,Ma Na Pa Dengle Pul Nadikhathi,Dimond Water Park,6,06:10,23:30
+159,159DOWN,DOWN,Standard,Talegaon Dhamdhere Bazar,Ma Na Pa Shramik Bhavan,75,06:00,23:40
+159,159UP,UP,Standard,Ma Na Pa Shramik Bhavan,Talegaon Dhamdhere Bazar,74,02:22,22:10
+159A,159ADOWN,DOWN,Standard,Koregaon Bhima,Ma Na Pa Shramik Bhavan,73,08:00,20:00
+159A,159AUP,UP,Standard,Ma Na Pa Shramik Bhavan,Koregaon Bhima,73,08:00,20:00
+159B,159BDOWN,DOWN,Standard,Loni Dhamni,Ma Na Pa Shramik Bhavan,8,06:30,17:15
+159B,159BUP,UP,Standard,Ma Na Pa Shramik Bhavan,Loni Dhamni,10,05:45,18:50
+159C,159CDOWN,DOWN,Standard,Loni Dhamni,Shikrapur St Stand,73,08:00,20:00
+159C,159CUP,UP,Standard,Shikrapur St Stand,Loni Dhamni,73,08:00,20:00
+160,160DOWN,DOWN,Standard,Manjari Budruk,Shaniwarwada Stand,48,00:05,23:40
+160,160UP,UP,Standard,Shaniwarwada Stand,Manjari Budruk,45,05:25,22:35
+160A,160ADOWN,DOWN,Standard,Manjari Budruk,Hadapsar Gadital Solapur Road,73,08:00,20:00
+160A,160AUP,UP,Standard,Hadapsar Gadital Solapur Road,Manjari Budruk,73,08:00,20:00
+161,161DOWN,DOWN,Standard,Zilla Parishad Shala Karegaon,Kesnand Phata Wagholi,37,06:50,20:35
+161,161UP,UP,Standard,Wagholi Kesnand Phata,Zilla Parishad Shala Karegaon,46,05:05,22:15
+161B,161BDOWN,DOWN,Standard,Dnyan Ganga University Shirur,Yash Inn Chowk Karegaon,73,08:00,20:00
+161B,161BUP,UP,Standard,Yash Inn Chowk Karegaon,Dnyan Ganga University Shirur,73,08:00,20:00
+161C,161CDOWN,DOWN,Standard,Zilla Parishad Shala Karegaon,Wagholi Depot,73,08:00,20:00
+161C,161CUP,UP,Standard,Wagholi Depot,Zilla Parishad Shala Karegaon,73,08:00,20:00
+161D,161DDOWN,DOWN,Standard,Dnyan Ganga University Shirur,Wagholi Depot,73,08:00,20:00
+161D,161DUP,UP,Standard,Wagholi Depot,Dnyan Ganga University Shirur,73,08:00,20:00
+162,162DOWN,DOWN,Standard,Pabal Gaon,Ma Na Pa Shramik Bhavan,5,06:15,17:25
+162,162UP,UP,Standard,Ma Na Pa Shramik Bhavan,Pabal Gaon,5,06:05,19:45
+163,163DOWN,DOWN,Standard,Dhole Patil Collage,Pune Station Ambedkar Putala,56,00:05,23:50
+163,163UP,UP,Standard,Pune Station Ambedkar Putala,Dhole Patil Collage,56,01:15,23:15
+163A,163ADOWN,DOWN,Standard,Kharadi Gaon,Pune Station Ambedkar Putala,73,08:00,20:00
+163A,163AUP,UP,Standard,Pune Station Ambedkar Putala,Kharadi Gaon,73,08:00,20:00
+164,164DOWN,DOWN,Standard,Nhavare,Ma Na Pa Shramik Bhavan,13,06:30,22:15
+164,164UP,UP,Standard,Ma Na Pa Shramik Bhavan,Nhavare,11,05:30,18:35
+164A,164ADOWN,DOWN,Standard,Nhavare,Shikrapur St Stand,73,08:00,20:00
+164A,164AUP,UP,Standard,Shikrapur St Stand,Nhavare,73,08:00,20:00
+165,165DOWN,DOWN,Standard,Vadgaon Sheri,Ma Na Pa Dengle Pul Nadikhathi,54,06:10,23:25
+165,165UP,UP,Standard,Ma Na Pa Dengle Pul Nadikathi,Vadgaon Sheri,54,05:15,21:50
+166,166DOWN,DOWN,Standard,Lohgaon Airport,Pune Station Ambedkar Putala,35,00:00,23:40
+166,166UP,UP,Standard,Pune Station Ambedkar Putala,Lohegaon Airport,34,05:20,23:00
+166A,166ADOWN,DOWN,Standard,SRA Colony Vimannagar,Ma Na Pa Shramik Bhavan,73,08:00,20:00
+166A,166AUP,UP,Standard,Ma Na Pa Shramik Bhavan,SRA Colony Vimannagar,73,08:00,20:00
+166C,166CDOWN,DOWN,Standard,SRA Colony Vimannagar,Pune Station Ambedkar Putala,73,08:00,20:00
+166C,166CUP,UP,Standard,Pune Station Ambedkar Putala,SRA Colony Vimannagar,73,08:00,20:00
+167,167DOWN,DOWN,Standard,Kesnand Phata Wagholi,Bhekrai Nagar,98,00:10,23:50
+167,167UP,UP,Standard,Bhekrai Nagar,Wagholi Kesnand Phata,98,04:40,23:10
+167A,167ADOWN,DOWN,Standard,Kesnand Phata Wagholi,Hadapsar Gadital Solapur Road,73,08:00,20:00
+167A,167AUP,UP,Standard,Hadapsar Gadital Solapur Road,Kesnand Phata Wagholi,73,08:00,20:00
+168,168DOWN,DOWN,Standard,Keshav Nagar,Shaniwarwada Stand,18,06:10,22:50
+168,168UP,UP,Standard,Shaniwarwada Stand,Keshav Nagar,18,05:05,21:35
+169,169DOWN,DOWN,Standard,Keshav Nagar,Shaniwarwada Stand,40,06:15,20:30
+169,169UP,UP,Standard,Shaniwarwada Stand,Keshav Nagar,60,05:00,22:25
+170,170DOWN,DOWN,Standard,Yewalewadi,Pune Station Depot,73,08:00,20:00
+170,170UP,UP,Standard,Pune Station Depot,Yewalewadi,73,08:00,20:00
+170E,170EDOWN,DOWN,Standard,Defence Colony,Pune Station Depot,73,08:00,20:00
+170E,170EUP,UP,Standard,Pune Station Depot,Defence Colony,73,08:00,20:00
+170M,170MDOWN,DOWN,Standard,Yewalewadi,Pune Station Depot,73,08:00,20:00
+170M,170MUP,UP,Standard,Pune Station Depot,Yewalewadi,73,08:00,20:00
+170MRING,170MRING,RING,Ring,Pune Station Depot,Pune Station Depot,10,07:50,21:10
+170RING,170RING,RING,Ring,Pune Station Depot,Pune Station Depot,143,04:50,22:45
+171,171DOWN,DOWN,Standard,Nhavare,Hadapsar Gadital Solapur Road,6,06:45,17:30
+171,171UP,UP,Standard,Hadapsar Gadital Solapur Road,Nhavare,7,06:00,19:00
+171A,171ADOWN,DOWN,Standard,Nhavare,Kedgaon Chaufula,73,08:00,20:00
+171A,171AUP,UP,Standard,Kedgaon Chaufula,Nhavare,73,08:00,20:00
+171B,171BDOWN,DOWN,Standard,Kedgaon Chaufula,Hadapsar Gadital Solapur Road,73,08:00,20:00
+171B,171BUP,UP,Standard,Hadapsar Gadital Solapur Road,Kedgaon Chaufula,73,08:00,20:00
+172,172DOWN,DOWN,Standard,Pune Station Jayprakash Stand,Yewalewadi,6,07:10,21:10
+172,172UP,UP,Standard,Yewalewadi,Pune Station Jayprakash Stand,6,06:00,19:25
+174,174DOWN,DOWN,Standard,Nda 10 No. Gate,Pune Station Moledina Stand,24,06:35,18:15
+174,174UP,UP,Standard,Pune Station Moledina Stand,Nda 10 No. Gate,48,04:55,20:50
+175,175DOWN,DOWN,Standard,Hadapsar Gadital,Shaniwarwada Stand,6,06:50,20:45
+175,175UP,UP,Standard,Shaniwarwada Stand,Hadapsar Gadital,6,05:55,19:15
+175A,175ADOWN,DOWN,Standard,SRA Colony Jahangir Nagar,Shaniwarwada Stand,73,08:00,20:00
+175A,175AUP,UP,Standard,Shaniwarwada Stand,SRA Colony Jahangir Nagar,73,08:00,20:00
+176,176DOWN,DOWN,Standard,Vadachi Wadi,Pune Station Depot,4,07:25,17:55
+176,176UP,UP,Standard,Pune Station Depot,Vadachi Wadi,4,08:45,19:15
+177,177DOWN,DOWN,Standard,Bhangire Nagar Mahamadwadi,Pune Station Depot,32,06:15,23:30
+177,177UP,UP,Standard,Pune Station Depot,Bhangire Nagar Mahamadwadi,32,05:15,22:30
+179,179DOWN,DOWN,Standard,Lohegaon Khandoba Mal,Hadapsar Gadital,16,06:20,22:25
+179,179UP,UP,Standard,Hadapsar Gadital,Lohegaon Khandoba Mal,24,05:00,23:55
+180,180DOWN,DOWN,Standard,Bhekrai Nagar,Na Ta Wadi,15,06:45,19:50
+180,180UP,UP,Standard,Na Ta Wadi,Bhekrai Nagar,17,05:30,19:00
+183,183DOWN,DOWN,Standard,Wagholi Kesnand Phata,Hadapsar Gadital Solapur Road,18,05:45,22:40
+183,183UP,UP,Standard,Hadapsar Gadital Solapur Road,Wagholi Kesnand Phata,18,04:30,21:25
+184,184DOWN,DOWN,Standard,Ramdara,Hadapsar Gadital Solapur Road,8,06:10,20:00
+184,184UP,UP,Standard,Hadapsar Gadital Solapur Road,Ramdara,8,05:15,19:25
+185,185DOWN,DOWN,Standard,Kesnand Phata Wagholi,Hadapsar Gadital,16,06:45,22:15
+185,185UP,UP,Standard,Hadapsar Gadital,Wagholi Kesnand Phata,16,06:00,21:10
+186,186DOWN,DOWN,Standard,Jspm College,Hadapsar Gadital,13,07:00,20:40
+186,186UP,UP,Standard,Hadapsar Gadital,Jspm College,13,06:30,19:40
+188,188DOWN,DOWN,Standard,Katraj Kondhwa Road,Hadapsar Gadital,75,06:45,21:40
+188,188UP,UP,Standard,Hadapsar Gadital,Katraj Kondhwa Road,75,05:30,20:05
+189,189DOWN,DOWN,Standard,Dhangar Vasti,Hadapsar Gadital,85,06:20,22:30
+189,189UP,UP,Standard,Hadapsar Gadital,Dhangar Vasti,86,05:40,22:40
+190,190DOWN,DOWN,Standard,Mastani Talav Vadaki,Hadapsar Gadital,73,08:00,20:00
+190,190UP,UP,Standard,Hadapsar Gadital,Mastani Talav Vadaki,73,08:00,20:00
+190B,190BDOWN,DOWN,Standard,Wadkigaon,Hadapsar Gadital,17,06:20,22:00
+190B,190BUP,UP,Standard,Hadapsar Gadital,Wadkigaon,17,05:25,20:40
+192,192DOWN,DOWN,Standard,Vadachi Wadi,Hadapsar Gadital,42,06:00,20:10
+192,192UP,UP,Standard,Hadapsar Gadital,Vadachi Wadi,56,05:05,21:40
+193,193DOWN,DOWN,Standard,Khutbav Gaon,Hadapsar Gadital Solapur Road,3,07:00,17:00
+193,193UP,UP,Standard,Hadapsar Gadital Solapur Road,Khutbav Gaon,3,09:00,19:00
+195,195DOWN,DOWN,Standard,Holkarwadi,Hadapsar Gadital,30,06:10,19:40
+195,195UP,UP,Standard,Hadapsar Gadital,Holkarwadi,40,05:15,21:30
+196,196DOWN,DOWN,Standard,Adarsh Nagar uruli devachi,Hadapsar Gadital,8,06:35,19:35
+196,196UP,UP,Standard,Hadapsar Gadital,Adarsh Nagar uruli devachi,10,05:55,20:55
+198,198DOWN,DOWN,Standard,Manjari Budruk,Hadapsar Gadital,18,06:35,19:50
+198,198UP,UP,Standard,Hadapsar Gadital,Manjari Budruk,24,05:40,21:15
+199,199DOWN,DOWN,Standard,Shewalewadi Depot,Kothrud Depot,45,05:20,20:50
+199,199UP,UP,Standard,Kothrud Depot,Shewalewadi Depot,45,06:50,22:10
+200,200DOWN,DOWN,Standard,Alandi,Shewalewadi Depot,34,05:50,22:05
+200,200UP,UP,Standard,Shewalewadi Depot,Alandi,31,05:25,19:35
+201,201DOWN,DOWN,Standard,Alandi,Bhekrai Nagar,53,05:10,21:35
+201,201UP,UP,Standard,Bhekrai Nagar,Alandi,53,05:00,21:40
+202,202DOWN,DOWN,Standard,Ganpati Matha,Shewalewadi Depot,48,06:50,22:50
+202,202UP,UP,Standard,Shewalewadi Depot,Ganpati Matha,48,05:00,21:00
+203,203DOWN,DOWN,Standard,Pune Station Moledina Stand,Shewalewadi Depot,73,08:00,20:00
+203,203UP,UP,Standard,Shewalewadi Depot,Pune Station Moledina Stand,73,08:00,20:00
+203A,203ADOWN,DOWN,Standard,Pune Station St. Helena'S Stand,Hadapsar Gadital,73,08:00,20:00
+203A,203AUP,UP,Standard,Hadapsar Gadital,Pune Station St. Helena'S Stand,73,08:00,20:00
+203RING,203RING,RING,Ring,Shewalewadi Depot,Shewalewadi,108,05:15,22:05
+204,204DOWN,DOWN,Standard,Chinchwadgaon,Bhekrai Nagar,71,00:00,23:45
+204,204UP,UP,Standard,Bhekrai Nagar,Chinchwadgaon Aundh Road / Chinchwadgaon,71,04:45,22:15
+205,205DOWN,DOWN,Standard,Sangvi Vasantdada Putala,Shewalewadi Depot,16,07:00,22:30
+205,205UP,UP,Standard,Shewalewadi Depot,Sangvi Vasantdada Putala,16,05:30,20:45
+207,207DOWN,DOWN,Standard,Saswad,Swargate,15,05:30,22:05
+207,207UP,UP,Standard,Swargate,Saswad,15,04:45,20:20
+207A,207ADOWN,DOWN,Standard,Saswad,Hadapsar Gadital,52,00:05,22:05
+207A,207AUP,UP,Standard,Hadapsar Gadital,Saswad,52,05:25,23:05
+207AC,207ACDOWN,DOWN,Standard,Saswad,Ma Na Pa Shramik Bhavan,73,08:00,20:00
+207AC,207ACUP,UP,Standard,Ma Na Pa Shramik Bhavan,Saswad,73,08:00,20:00
+207D,207DUP,UP,Standard,Hadapsar Gadital,Ma Na Pa Dengle Pul Nadikhathi,73,08:00,20:00
+207K,207KDOWN,DOWN,Standard,Narayanpur,Hadapsar Gadital,73,08:00,20:00
+207K,207KUP,UP,Standard,Hadapsar Gadital,Narayanpur,73,08:00,20:00
+207N,207NDOWN,DOWN,Standard,Narayanpur,Saswad,73,08:00,20:00
+207N,207NUP,UP,Standard,Saswad,Narayanpur,73,08:00,20:00
+208,208DOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Bhekrai Nagar,18,07:50,22:00
+208,208UP,UP,Standard,Bhekrai Nagar,Hinjawadi Maan Phase 3,36,00:00,23:10
+208A,208ADOWN,DOWN,Standard,Ma Na Pa Shramik Bhavan,Bhekrai Nagar,73,08:00,20:00
+208A,208AUP,UP,Standard,Bhekrai Nagar,Ma Na Pa Shramik Bhavan,73,08:00,20:00
+209,209DOWN,DOWN,Standard,Saswad,Katraj Kondhwa Road,58,06:10,22:40
+209,209UP,UP,Standard,Katraj Kondhwa Road,Saswad,59,05:15,21:55
+209A,209ADOWN,DOWN,Standard,Saswad,Swargate,4,07:15,18:40
+209A,209AUP,UP,Standard,Swargate,Saswad,4,05:45,17:10
+209B,209BDOWN,DOWN,Standard,Saswad,Katraj Kondhwa Road,73,08:00,20:00
+209B,209BUP,UP,Standard,Katraj Kondhwa Road,Saswad,73,08:00,20:00
+210,210DOWN,DOWN,Standard,Midc Jejuri,Hadapsar Gadital,30,06:00,17:55
+210,210UP,UP,Standard,Hadapsar Gadital,Midc Jejuri,35,06:00,20:55
+211,211DOWN,DOWN,Standard,Uruli Kanchan,Saswad,6,07:00,20:15
+211,211UP,UP,Standard,Saswad,Uruli Kanchan,8,05:50,19:00
+212,212DOWN,DOWN,Standard,Morgaon St Stand,Hadapsar Gadital,3,06:30,17:00
+212,212UP,UP,Standard,Hadapsar Gadital,Morgaon St Stand,3,09:05,20:00
+213,213DOWN,DOWN,Standard,Nira,Hadapsar Gadital,13,06:15,21:00
+213,213UP,UP,Standard,Hadapsar Gadital,Nira,13,05:35,20:30
+214,214DOWN,DOWN,Standard,Shingad Collage Ambegaon,Katraj,26,06:50,20:35
+214,214UP,UP,Standard,Katraj,Shingad Collage Ambegaon,28,06:20,21:45
+215,215DOWN,DOWN,Standard,Swargate,Chintamani Dnyanpith,37,05:30,22:40
+215,215UP,UP,Standard,Chintamani Dnyanpith,Swargate,35,06:15,23:30
+216,216DOWN,DOWN,Standard,Shivaji Nagar,Bharati Vidyapeeth,50,06:40,22:50
+216,216UP,UP,Standard,Bharati Vidyapeeth,Shivaji Nagar,52,05:40,21:50
+216A,216ADOWN,DOWN,Standard,Khadki Railway Station,Bharati Vidyapeeth,73,08:00,20:00
+216A,216AUP,UP,Standard,Bharati Vidyapeeth,Khadki Railway Station,73,08:00,20:00
+216B,216BDOWN,DOWN,Standard,Khadki Railway Station,Bharati Vidyapeeth,73,08:00,20:00
+216B,216BUP,UP,Standard,Bharati Vidyapeeth,Khadki Railway Station,73,08:00,20:00
+218,218DOWN,DOWN,Standard,Virgaon,Hadapsar Gadital,3,07:30,15:00
+218,218UP,UP,Standard,Hadapsar Gadital,Virgaon,4,09:00,17:30
+218A,218ADOWN,DOWN,Standard,Virgaon,Saswad,73,08:00,20:00
+218A,218AUP,UP,Standard,Saswad,Virgaon,73,08:00,20:00
+219,219DOWN,DOWN,Standard,Alandi,Kothrud Depot,3,07:40,18:15
+219,219UP,UP,Standard,Kothrud Depot,Alandi,3,06:05,15:45
+220,220DOWN,DOWN,Standard,Zilla Parishad Shala Kesnand,Hadapsar Gadital,8,07:00,21:00
+220,220UP,UP,Standard,Hadapsar Gadital,Zilla Parishad Shala Kesnand,10,05:30,22:40
+221,221DOWN,DOWN,Standard,I V Estate Wagholi,Wagholi Kesnand Phata,16,06:40,20:35
+221,221UP,UP,Standard,Kesnand Phata Wagholi,IV VILLA LANE NO. 1,16,07:00,20:55
+225,225DOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Kharadi Gaon,7,07:55,21:25
+225,225UP,UP,Standard,Kharadi Gaon,Hinjawadi Maan Phase 3,10,05:00,22:50
+227,227DOWN,DOWN,Standard,Marnewadi,Marketyard Depot,4,06:50,20:45
+227,227UP,UP,Standard,Marketyard Depot,Marnewadi,4,05:10,18:55
+227A,227ADOWN,DOWN,Standard,Mhasoba Mandir Kharawade,Marketyard Depot,12,06:00,22:10
+227A,227AUP,UP,Standard,Marketyard Depot,Mhasoba Mandir Kharawade,8,06:20,19:50
+227AB,227ABDOWN,DOWN,Standard,Lahavaharde Gaon,Marketyard Depot,73,08:00,20:00
+227AB,227ABUP,UP,Standard,Marketyard Depot,Lahavaharde Gaon,73,08:00,20:00
+228,228DOWN,DOWN,Standard,Vadgaon Mawal,Katraj,49,06:00,23:20
+228,228UP,UP,Standard,Katraj,Vadgaon Mawal,52,05:00,23:20
+228A,228ADOWN,DOWN,Standard,Vadgaon Mawal,Balewadi Depot,73,08:00,20:00
+228A,228AUP,UP,Standard,Balewadi Depot,Vadgaon Mawal,73,08:00,20:00
+228B,228BDOWN,DOWN,Standard,Balewadi Depot,Katraj,73,08:00,20:00
+228B,228BUP,UP,Standard,Katraj,Balewadi Depot,73,08:00,20:00
+231,231DOWN,DOWN,Standard,Shilim Gaon,Marketyard Depot,4,07:30,20:00
+231,231UP,UP,Standard,Marketyard Depot,Shilim Gaon,4,05:00,18:45
+231B,231BDOWN,DOWN,Standard,Shilim Gaon,Paud St Stand,73,08:00,20:00
+231B,231BUP,UP,Standard,Paud St Stand,Shilim Gaon,73,08:00,20:00
+232,232DOWN,DOWN,Standard,Gram Panchayat Belawade,Marketyard Depot,3,06:30,17:10
+232,232UP,UP,Standard,Marketyard Depot,Gram Panchayat Belawade,3,09:50,19:35
+233,233DOWN,DOWN,Standard,Paud Shashkiy Vishram Gruh,Marketyard Depot,14,05:45,21:45
+233,233UP,UP,Standard,Marketyard Depot,Paud Shashkiy Vishram Gruh,15,02:00,22:00
+233A,233ADOWN,DOWN,Standard,Kolwan Gaon,Marketyard Depot,9,06:30,21:00
+233A,233AUP,UP,Standard,Marketyard Depot,Kolwan Gaon,9,06:10,20:30
+233B,233BDOWN,DOWN,Standard,Bhadasgaon,Marketyard Depot,3,06:30,15:45
+233B,233BUP,UP,Standard,Marketyard Depot,Bhadasgaon,3,08:15,18:45
+234,234DOWN,DOWN,Standard,Dhole Patil Collage,Ma Na Pa Shramik Bhavan,47,01:15,21:50
+234,234UP,UP,Standard,Ma Na Pa Shramik Bhavan,Dhole Patil Collage,49,05:05,22:30
+235,235DOWN,DOWN,Standard,Kharadi Gaon,Katraj,50,00:10,23:30
+235,235UP,UP,Standard,Katraj,Kharadi Gaon,50,01:15,22:25
+236,236DOWN,DOWN,Standard,Kesnand Phata Wagholi,Katraj,37,05:00,22:30
+236,236UP,UP,Standard,Katraj,Wagholi Kesnand Phata,37,00:05,23:35
+256,256DOWN,DOWN,Standard,Balewadi Depot,Pune Station Moledina Stand,53,05:00,22:00
+256,256UP,UP,Standard,Pune Station Moledina Stand,Balewadi Depot,51,06:00,23:55
+256A,256ADOWN,DOWN,Standard,Balewadi Depot,Ma Na Pa Main Gate,73,08:00,20:00
+256A,256AUP,UP,Standard,Ma Na Pa Main Gate,Balewadi Depot,73,08:00,20:00
+257,257DOWN,DOWN,Standard,Alandi,Panaychi Taki Markal,18,06:30,19:50
+257,257UP,UP,Standard,Panaychi Taki Markal,Alandi,22,06:00,21:10
+257A,257ADOWN,DOWN,Standard,Indian Oil Petrol Pump Tulapur,Wagholi Kesnand Phata,12,07:50,21:00
+257A,257AUP,UP,Standard,Wagholi Kesnand Phata,Indian Oil Petrol Pump Tulapur,13,07:00,20:10
+258,258DOWN,DOWN,Standard,Nilanjan Society Soosgaon,Ma Na Pa Main Gate,4,10:50,17:40
+258,258UP,UP,Standard,Ma Na Pa Main Gate,Nilanjan Society Soosgaon,5,08:50,18:40
+262,262DOWN,DOWN,Standard,Sant Tukaram Maharaj Krida Sankul Dehugaon,Pune Station Moledina Stand,8,06:30,21:45
+262,262UP,UP,Standard,Pune Station Moledina Stand,Sant Tukaram Maharaj Krida Sankul Dehugaon,8,04:30,19:45
+264,264DOWN,DOWN,Standard,Pabal Gaon,Bhosari Pmt Chowk,3,06:45,15:45
+264,264UP,UP,Standard,Bhosari Pmt Chowk,Pabal Gaon,2,09:00,13:45
+276,276DOWN,DOWN,Standard,Chinchwadgaon,Ganpati Matha,60,01:10,22:45
+276,276UP,UP,Standard,Ganpati Matha,Chinchwadgaon Aundh Road / Chinchwadgaon,59,01:14,21:35
+276A,276ADOWN,DOWN,Standard,Chinchwadgaon,Nda 10 No. Gate,73,08:00,20:00
+276A,276AUP,UP,Standard,Nda 10 No. Gate,Chinchwadgaon Aundh Road / Chinchwadgaon,73,08:00,20:00
+276B,276BUP,UP,Standard,Ganpati Matha,Masulkar Colony,73,08:00,20:00
+276C,276CDOWN,DOWN,Standard,Masulkar Colony,Nda 10 No. Gate,73,08:00,20:00
+277,277DOWN,DOWN,Standard,Bhosari Terminal,Kothrud Depot,16,07:45,17:45
+277,277UP,UP,Standard,Kothrud Depot,Bhosari Terminal,29,06:00,20:00
+279,279DOWN,DOWN,Standard,Katar Khadak,Marketyard Depot,2,06:55,16:30
+279,279UP,UP,Standard,Marketyard Depot,Katar Khadak,3,09:30,19:25
+281,281DOWN,DOWN,Standard,Nigdi Bhakti Shakti,Ganpati Matha,28,06:25,21:45
+281,281UP,UP,Standard,Ganpati Matha,Nigdi Bhakti Shakti,27,06:05,21:35
+282,282DOWN,DOWN,Standard,Bhosari Terminal,Ganpati Matha,32,07:30,23:05
+282,282UP,UP,Standard,Ganpati Matha,Bhosari Terminal,35,05:50,21:20
+283,283DOWN,DOWN,Standard,Pune Station Moledina Stand,Kumbare Park,3,08:15,15:25
+283,283UP,UP,Standard,Kumbare Park,Pune Station Moledina Stand,4,07:20,16:45
+287,287DOWN,DOWN,Standard,Bhosari Pmt Chowk,DY Patil College Lohagaon,10,15:35,22:05
+287,287UP,UP,Standard,DY Patil College Lohagaon,Bhosari Pmt Chowk,12,06:00,14:00
+289,289DOWN,DOWN,Standard,Shewalewadi Depot,Upper Depot,12,06:10,20:15
+289,289UP,UP,Standard,Upper Depot,Shewalewadi Depot,18,04:55,22:10
+290,290DOWN,DOWN,Standard,Swargate,Jambhulwadi,69,01:01,22:35
+290,290UP,UP,Standard,Jambhulwadi,Swargate,66,05:10,23:30
+290A,290ADOWN,DOWN,Standard,Katraj,Jambhulwadi,73,08:00,20:00
+290A,290AUP,UP,Standard,Jambhulwadi,Katraj,73,08:00,20:00
+291,291DOWN,DOWN,Standard,Hadapsar Gadital,Katraj Kondhwa Road,99,06:00,22:35
+291,291UP,UP,Standard,Katraj Kondhwa Road,Hadapsar Gadital,100,04:50,22:15
+292,292DOWN,DOWN,Standard,Kondhanpur,Balaji Nagar Corner Satara Road,20,05:50,19:30
+292,292UP,UP,Standard,Balaji Nagar Corner Satara Road,Kondhanpur,29,05:15,21:10
+292A,292ADOWN,DOWN,Standard,Kalyangaon,Balaji Nagar Corner Satara Road,73,08:00,20:00
+292A,292AUP,UP,Standard,Balaji Nagar Corner Satara Road,Kalyangaon,73,08:00,20:00
+292B,292BDOWN,DOWN,Standard,Avsarwadi,Balaji Nagar Corner Satara Road,73,08:00,20:00
+292B,292BUP,UP,Standard,Balaji Nagar Corner Satara Road,Avsarwadi,73,08:00,20:00
+292C,292CDOWN,DOWN,Standard,Kondhanpur,Balaji Nagar Corner Satara Road,73,08:00,20:00
+292C,292CUP,UP,Standard,Balaji Nagar Corner Satara Road,Kondhanpur,73,08:00,20:00
+292D,292DDOWN,DOWN,Standard,Kusgaon,Balaji Nagar Corner Satara Road,73,08:00,20:00
+292D,292DUP,UP,Standard,Balaji Nagar Corner Satara Road,Kusgaon,73,08:00,20:00
+293,293DOWN,DOWN,Standard,Saswad,Balaji Nagar Corner Satara Road,4,08:10,20:35
+293,293UP,UP,Standard,Balaji Nagar Corner Satara Road,Saswad,3,06:20,16:00
+296,296DOWN,DOWN,Standard,Velhe,Balaji Nagar Corner Satara Road,12,05:55,21:00
+296,296UP,UP,Standard,Balaji Nagar Corner Satara Road,Velhe,12,06:50,20:50
+296A,296ADOWN,DOWN,Standard,Vangniwadi,Balaji Nagar Corner Satara Road,3,07:00,16:05
+296A,296AUP,UP,Standard,Balaji Nagar Corner Satara Road,Vangniwadi,3,09:40,18:40
+297,297DOWN,DOWN,Standard,Shivaji Nagar,Rajas Society,7,07:00,21:15
+297,297UP,UP,Standard,Rajas Society,Shivaji Nagar,7,06:00,20:10
+298,298DOWN,DOWN,Standard,Chinchwadgaon,Gujarwadi Pmt Bus Stand,72,03:55,23:00
+298,298UP,UP,Standard,Gujarwadi Pmt Bus Stand,Chinchwadgaon Aundh Road / Chinchwadgaon,72,02:12,23:00
+299,299DOWN,DOWN,Standard,Bhosari Terminal,Gujarwadi Pmt Bus Stand,68,06:00,22:15
+299,299UP,UP,Standard,Gujarwadi Pmt Bus Stand,Bhosari Terminal,67,05:55,22:20
+301,301DOWN,DOWN,Standard,Shewalewadi Depot,Katraj,100,04:40,22:45
+301,301UP,UP,Standard,Katraj,Shewalewadi Depot,100,00:15,23:45
+301A,301ADOWN,DOWN,Standard,Bhekrai Nagar,Katraj,30,08:10,23:25
+301A,301AUP,UP,Standard,Katraj,Bhekrai Nagar,30,00:00,22:05
+301C,301CDOWN,DOWN,Standard,Hadapsar Gadital,Swargate,73,08:00,20:00
+301C,301CUP,UP,Standard,Swargate,Hadapsar Gadital,73,08:00,20:00
+301M,301MDOWN,DOWN,Standard,Hadapsar Gadital,Swargate,73,08:00,20:00
+301M,301MUP,UP,Standard,Swargate,Hadapsar Gadital,73,08:00,20:00
+302,302DOWN,DOWN,Standard,Bhosari Gavhane Vasti,Pimprigaon,67,05:50,23:10
+302,302UP,UP,Standard,Pimprigaon,Bhosari Gavhane Vasti,68,05:15,22:35
+302A,302ADOWN,DOWN,Standard,Alandi,Pimprigaon,6,06:20,19:30
+302A,302AUP,UP,Standard,Pimprigaon,Alandi,8,05:20,20:50
+303,303DOWN,DOWN,Standard,Akurdi Railway Station,Nigdi Pawale Chowk,41,06:15,22:05
+303,303UP,UP,Standard,Nigdi Pawale Chowk,Akurdi Railway Station,41,05:45,21:35
+303A,303ADOWN,DOWN,Standard,Gahunjegaon,Nigdi Pawale Chowk,4,09:00,17:25
+303A,303AUP,UP,Standard,Nigdi Pawale Chowk,Gahunjegaon,5,08:10,18:25
+304,304DOWN,DOWN,Standard,Bhosari Gavhane Vasti,Chinchwadgaon,94,05:45,23:55
+304,304UP,UP,Standard,Chinchwadgaon,Bhosari Gavhane Vasti,90,05:00,23:15
+305,305DOWN,DOWN,Standard,Vadgaon Mawal,Nigdi Pawale Chowk,40,06:00,22:40
+305,305UP,UP,Standard,Nigdi Pawale Chowk,Vadgaon Mawal,40,05:00,21:50
+305A,305ADOWN,DOWN,Standard,Greenbase Industrial Park Navlakh Umbre,Nigdi Pawale Chowk,9,06:50,18:40
+305A,305AUP,UP,Standard,Nigdi Pawale Chowk,Greenbase Industrial Park Navlakh Umbre,10,05:45,19:25
+305B,305BDOWN,DOWN,Standard,Mindewadi Navlakh Umbre,Nigdi Pawale Chowk,4,08:05,18:10
+305B,305BUP,UP,Standard,Nigdi Pawale Chowk,Mindewadi Navlakh Umbre,5,06:30,20:10
+306,306DOWN,DOWN,Standard,Megapolis Phase 3,Dange Chowk,73,08:00,20:00
+306,306UP,UP,Standard,Dange Chowk,Megapolis Phase 3,73,08:00,20:00
+306A,306ADOWN,DOWN,Standard,Hinjewadi Hills Dattawadi,Dange Chowk,2,08:30,19:45
+306A,306AUP,UP,Standard,Dange Chowk,Hinjewadi Hills Dattawadi,3,07:40,20:50
+307,307DOWN,DOWN,Standard,ISKCON Mandir in Shindewasti Ravet,Chinchwadgaon,9,07:50,20:50
+307,307UP,UP,Standard,Chinchwadgaon,ISKCON Mandir in Shindewasti Ravet,11,07:15,21:25
+308,308DOWN,DOWN,Standard,Gharkul Vasahat Chikhali,Nigdi Pawale Chowk,23,06:30,21:40
+308,308UP,UP,Standard,Nigdi Pawale Chowk,Gharkul Vasahat Chikhali,24,06:00,21:10
+309,309DOWN,DOWN,Standard,Sant Tukaram Maharaj Krida Sankul Dehugaon,Alandi,88,06:15,23:05
+309,309UP,UP,Standard,Alandi,Sant Tukaram Maharaj Krida Sankul Dehugaon,90,05:05,21:55
+309A,309ADOWN,DOWN,Standard,Siddhanta College Sudumbare,Alandi,73,08:00,20:00
+309A,309AUP,UP,Standard,Alandi,Siddhanta College Sudumbare,73,08:00,20:00
+310,310DOWN,DOWN,Standard,Nageshwar Vidyalaya Chikhli,Pune Station Depot,73,08:00,20:00
+310,310UP,UP,Standard,Pune Station Depot,Nageshwar Vidyalaya Chikhli,73,08:00,20:00
+311,311DOWN,DOWN,Standard,Pimprigaon,Pune Station Depot,2,09:10,12:30
+311,311UP,UP,Standard,Pune Station Depot,Pimprigaon,2,07:50,11:05
+312,312DOWN,DOWN,Standard,Chinchwadgaon,Pune Station Depot,37,06:20,23:40
+312,312UP,UP,Standard,Pune Station Depot,Chinchwadgaon,22,05:00,21:05
+312A,312ADOWN,DOWN,Standard,Chinchwadgaon,Pune Station Depot,73,08:00,20:00
+312A,312AUP,UP,Standard,Pune Station Depot,Chinchwadgaon,73,08:00,20:00
+313,313DOWN,DOWN,Standard,Chandkhed,Chinchwadgaon,37,06:20,21:15
+313,313UP,UP,Standard,Chinchwadgaon,Chandkhed,37,05:30,19:45
+313B,313BDOWN,DOWN,Standard,Kasarsai Kharkhana,Chinchwadgaon,73,08:00,20:00
+313B,313BUP,UP,Standard,Chinchwadgaon,Kasarsai Kharkhana,73,08:00,20:00
+313C,313CDOWN,DOWN,Standard,Chinchwadgaon,Balewadi Depot,73,08:00,20:00
+313C,313CUP,UP,Standard,Balewadi Depot,Chinchwadgaon,73,08:00,20:00
+314,314DOWN,DOWN,Standard,Chakan Ambethan Chowk,Nigdi Pawale Chowk,42,05:50,23:15
+314,314UP,UP,Standard,Nigdi,Chakan Ambethan Chowk,42,04:30,21:50
+315,315DOWN,DOWN,Standard,Bhosari Pmt Chowk,Pune Station Sassoon Road,70,00:00,23:30
+315,315UP,UP,Standard,Pune Station Sassoon Road,Bhosari Pmt Chowk,70,04:35,22:40
+316,316DOWN,DOWN,Standard,Katar Khadak,Chinchwadgaon,4,07:40,19:05
+316,316UP,UP,Standard,Chinchwadgaon,Katar Khadak,4,06:15,17:30
+317,317DOWN,DOWN,Standard,Sambhaji Nagar,Pune Station Depot,16,06:15,23:00
+317,317UP,UP,Standard,Pune Station Depot,Sambhaji Nagar,16,05:00,21:30
+317A,317ADOWN,DOWN,Standard,Dapodi,Pune Station Depot,73,08:00,20:00
+317B,317BDOWN,DOWN,Standard,Sambhaji Nagar,Dapodi,73,08:00,20:00
+318,318DOWN,DOWN,Standard,Krishnanagar,Pune Station Moledina Stand,73,08:00,20:00
+318,318UP,UP,Standard,Pune Station Moledina Stand,Krishnanagar,73,08:00,20:00
+319,319DOWN,DOWN,Standard,Mukai Chowk,Pimplegurav,12,06:15,21:30
+319,319UP,UP,Standard,Pimplegurav,Mukai Chowk,15,05:45,22:45
+319A,319ADOWN,DOWN,Standard,Nigdi Bhakti Shakti,Pimplegurav,73,08:00,20:00
+319A,319AUP,UP,Standard,Pimplegurav,Nigdi Bhakti Shakti,73,08:00,20:00
+320,320DOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Chinchwadgaon,13,06:10,20:10
+320,320UP,UP,Standard,Chinchwadgaon,Hinjawadi Maan Phase 3,15,05:00,21:20
+322,322DOWN,DOWN,Standard,Akurdi Railway Station,Ma Na Pa Main Gate,51,06:30,22:00
+322,322UP,UP,Standard,Ma Na Pa Main Gate,Akurdi Railway Station,52,05:00,19:50
+322A,322ADOWN,DOWN,Standard,Akurdi Railway Station,Ganpati Matha,18,06:45,23:55
+322A,322AUP,UP,Standard,Ganpati Matha,Akurdi Railway Station,18,04:50,21:10
+323,323DOWN,DOWN,Standard,Nageshwar Vidyalaya Chikhli,Ma Na Pa Main Stand,32,07:20,19:10
+323,323UP,UP,Standard,Ma Na Pa Main Stand,Nageshwar Vidyalaya Chikhli,35,06:00,21:10
+323A,323ADOWN,DOWN,Standard,Gharkul Vasahat Chikhali,Ma Na Pa Main Stand,6,06:15,19:20
+323A,323AUP,UP,Standard,Ma Na Pa Main Stand,Gharkul Vasahat Chikhali,6,07:40,20:35
+324,324DOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Bhosari Terminal,92,06:35,23:15
+324,324UP,UP,Standard,Bhosari Terminal,Hinjawadi Maan Phase 3,93,05:15,22:20
+325,325DOWN,DOWN,Standard,Pimple Saudagar- Mahadev Mandir / Pimple Saudagar,Pune Station Moledina Stand,5,06:30,20:00
+325,325UP,UP,Standard,Pune Station Moledina Stand,Pimple Saudagar- Mahadev Mandir / Pimple Saudagar,5,05:15,18:30
+326,326DOWN,DOWN,Standard,Nageshwar Vidyalaya Chikhli,Pimprigaon,9,07:40,21:50
+326,326UP,UP,Standard,Pimprigaon,Nageshwar Vidyalaya Chikhli,10,05:20,21:10
+326A,326ADOWN,DOWN,Standard,Nageshwar Vidyalaya Chikhli,Pimprigaon,73,08:00,20:00
+326A,326AUP,UP,Standard,Pimprigaon,Nageshwar Vidyalaya Chikhli,73,08:00,20:00
+327,327DOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Alandi,28,06:30,20:10
+327,327UP,UP,Standard,Alandi,Hinjawadi Maan Phase 3,28,06:30,20:10
+327A,327ADOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Bhosari Pmt Chowk,73,08:00,20:00
+327A,327AUP,UP,Standard,Bhosari Pmt Chowk,Hinjawadi Maan Phase 3,73,08:00,20:00
+327B,327BDOWN,DOWN,Standard,Bhosari Pmt Chowk,Alandi,73,08:00,20:00
+327B,327BUP,UP,Standard,Alandi,Bhosari Pmt Chowk,73,08:00,20:00
+328,328DOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Wagholi Kesnand Phata,8,09:15,21:20
+328,328UP,UP,Standard,Wagholi Kesnand Phata,Hinjawadi Maan Phase 3,8,06:15,18:15
+329,329DOWN,DOWN,Standard,Siddhanta College Sudumbare,Dr. Babasaheb Ambedkar Chowk Pimpri Road,16,05:50,19:30
+329,329UP,UP,Standard,Dr. Babasaheb Ambedkar Chowk Pimpri Road,Siddhanta College Sudumbare,16,07:00,21:20
+329B,329BDOWN,DOWN,Standard,Siddhanta College Sudumbare,Nigdi Pawale Chowk,73,08:00,20:00
+329B,329BUP,UP,Standard,Nigdi Pawale Chowk,Siddhanta College Sudumbare,73,08:00,20:00
+330,330DOWN,DOWN,Standard,Maruti Mandir Talegaon Dabhade,Sant Tukaram Maharaj Krida Sankul Wadacha Mal Dehugaon,13,09:10,20:50
+330,330UP,UP,Standard,Sant Tukaram Maharaj Krida Sankul Dehugaon,Talegaon Dhabhade Maruti Mandir,14,06:10,22:45
+330A,330ADOWN,DOWN,Standard,Maruti Mandir Talegaon Dabhade,Alandi,73,08:00,20:00
+330A,330AUP,UP,Standard,Alandi,Talegaon Dhabhade Maruti Mandir,73,08:00,20:00
+331,331DOWN,DOWN,Standard,Pimple Saudagar- Mahadev Mandir / Pimple Saudagar,Bhosari Gavhane Vasti,72,06:45,23:00
+331,331UP,UP,Standard,Bhosari Gavhane Vasti,Pimple Saudagar,72,06:00,22:10
+331A,331ADOWN,DOWN,Standard,Pimple Saudagar- Mahadev Mandir / Pimple Saudagar,Charholigaon Burde Vasti,4,08:20,18:20
+331A,331AUP,UP,Standard,Charholigaon Burde Vasti,Pimple Saudagar,5,07:00,19:50
+331AD,331ADDOWN,DOWN,Standard,Pimpri Depot,Charholigaon Burde Vasti,73,08:00,20:00
+331AD,331ADUP,UP,Standard,Charholigaon Burde Vasti,Pimpri Depot,73,08:00,20:00
+331B,331BDOWN,DOWN,Standard,Pimple Saudagar- Mahadev Mandir / Pimple Saudagar,Charholigaon,5,07:05,19:55
+331B,331BUP,UP,Standard,Charholigaon,Pimple Saudagar,4,08:20,17:55
+331BE,331BEDOWN,DOWN,Standard,Pimpri Depot,Charholigaon,73,08:00,20:00
+331BE,331BEUP,UP,Standard,Charholigaon,Pimpri Depot,73,08:00,20:00
+332,332DOWN,DOWN,Standard,Tata Motors Bebadohal,Nigdi Pawale Chowk,7,06:45,21:10
+332,332UP,UP,Standard,Nigdi Pawale Chowk,Tata Motors Bebadohal,7,05:45,20:00
+333,333DOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Pune Station Moledina Stand,26,06:00,22:40
+333,333UP,UP,Standard,Pune Station Moledina Stand,Hinjawadi Maan Phase 3,26,04:30,20:55
+334,334DOWN,DOWN,Standard,Gharkul Vasahat Chikhali,Pimprigaon,4,06:30,11:15
+334,334UP,UP,Standard,Pimprigaon,Gharkul Vasahat Chikhali,4,07:15,12:35
+335,335DOWN,DOWN,Standard,Grampanchayat Sangwade,Nigdi Bhakti Shakti Stand,73,08:00,20:00
+335,335UP,UP,Standard,Nigdi Bhakti Shakti Stand,Grampanchayat Sangwade,73,08:00,20:00
+336,336DOWN,DOWN,Standard,Nigdi Bhakti Shakti,Kesnand Phata Wagholi,61,05:10,23:30
+336,336UP,UP,Standard,Wagholi Kesnand Phata,Bhakti Shakti Stand,58,05:10,23:30
+337,337DOWN,DOWN,Standard,Dsk Vishwa,Nigdi Bhakti Shakti Stand,8,06:40,21:55
+337,337UP,UP,Standard,Nigdi Bhakti Shakti Stand,Dsk Vishwa,8,04:50,19:55
+338,338DOWN,DOWN,Standard,Bhandara Dongar,Dr. Babasaheb Ambedkar Chowk Pimpri Road,73,08:00,20:00
+338,338UP,UP,Standard,Dr. Babasaheb Ambedkar Chowk Pimpri Road,Bhandara Dongar,73,08:00,20:00
+338A,338ADOWN,DOWN,Standard,Bhandara Dongar,Dehugaon,73,08:00,20:00
+338A,338AUP,UP,Standard,Dehugaon,Bhandara Dongar,73,08:00,20:00
+339,339DOWN,DOWN,Standard,Sant Nagar Rto Office,Gujarwadi Pmt Bus Stand,4,05:45,18:00
+339,339UP,UP,Standard,Gujarwadi Pmt Bus Stand,Sant Nagar Rto Office,5,07:30,21:50
+340,340DOWN,DOWN,Standard,Alandi,Nigdi Pawale Chowk,40,06:00,23:30
+340,340UP,UP,Standard,Nigdi Pawale Chowk,Alandi,40,00:10,22:45
+341,341DOWN,DOWN,Standard,Urse Gaon Vasudev Aashram,Nigdi Pawale Chowk,7,06:30,20:35
+341,341UP,UP,Standard,Nigdi Pawale Chowk,Urse Gaon Vasudev Aashram,7,05:15,19:05
+342,342DOWN,DOWN,Standard,Vasudev Aashram Ursegaon,Nigdi Pawale Chowk,4,07:30,16:35
+342,342UP,UP,Standard,Nigdi Pawale Chowk,Vasudev Aashram Ursegaon,5,06:35,17:40
+343,343DOWN,DOWN,Standard,Maruti Mandir Talegaon Dabhade,Chakan Ambethan Chowk,52,06:50,22:05
+343,343UP,UP,Standard,Chakan Ambethan Chowk,Talegaon Dhabhade Maruti Mandir,47,04:50,20:15
+343A,343ADOWN,DOWN,Standard,Maruti Mandir Talegaon Dabhade,Bhosari Chakan Road,73,08:00,20:00
+343A,343AUP,UP,Standard,Bhosari Chakan Road,Talegaon Dhabhade Maruti Mandir,73,08:00,20:00
+343B,343BUP,UP,Standard,Bhosari Chakan Road,Samarth Vidyalay Talegaon Dhabhade,73,08:00,20:00
+343C,343CDOWN,DOWN,Standard,Nutan college Talegaon Dhabhade,Chakan Ambethan Chowk,73,08:00,20:00
+344,344DOWN,DOWN,Standard,Baner Depot,Alandi,16,06:10,20:10
+344,344UP,UP,Standard,Alandi,Baner Depot,23,05:00,21:20
+344A,344ADOWN,DOWN,Standard,Susgaon Sunny World,Alandi,6,08:15,22:45
+344A,344AUP,UP,Standard,Alandi,Susgaon Sunny World,6,06:15,22:05
+344B,344BDOWN,DOWN,Standard,Susgaon Sunny World,Bhosari Pmt Chowk,73,08:00,20:00
+345,345DOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Bhosari Terminal,16,06:20,20:15
+345,345UP,UP,Standard,Bhosari Terminal,Hinjawadi Maan Phase 3,16,07:35,21:25
+346,346DOWN,DOWN,Standard,Bhosari Pmt Chowk,Kesnand Phata Wagholi,14,06:50,19:00
+346,346UP,UP,Standard,Wagholi Kesnand Phata,Bhosari Pmt Chowk,28,05:30,21:00
+348,348DOWN,DOWN,Standard,Nigdi Bhakti Shakti,Pune Station Moledina Stand,39,06:25,21:20
+348,348UP,UP,Standard,Pune Station Moledina Stand,Nigdi Bhakti Shakti,48,05:10,18:45
+349,349DOWN,DOWN,Standard,Nighoje Gaon,Bhosari Chakan Road,10,06:15,21:30
+349,349UP,UP,Standard,Bhosari Chakan Road,Nighoje Gaon,10,05:00,20:00
+350,350DOWN,DOWN,Standard,Sant Tukaram Maharaj Krida Sankul Dehugaon,Nigdi Tilak Chowk,80,05:30,22:40
+350,350UP,UP,Standard,Nigdi Tilak Chowk,Sant Tukaram Maharaj Krida Sankul Dehugaon,103,04:40,22:20
+350A,350ADOWN,DOWN,Standard,Siddhanta College Sudumbare,Nigdi Tilak Chowk,73,08:00,20:00
+350A,350AUP,UP,Standard,Nigdi Tilak Chowk,Siddhanta College Sudumbare,73,08:00,20:00
+351,351DOWN,DOWN,Standard,Jambe,Alandi,4,06:25,16:10
+351,351UP,UP,Standard,Alandi,Jambe,5,05:15,20:05
+351A,351ADOWN,DOWN,Standard,Jambe,Bhosari Pmt Chowk,73,08:00,20:00
+351A,351AUP,UP,Standard,Bhosari Pmt Chowk,Jambe,73,08:00,20:00
+352,352DOWN,DOWN,Standard,Rajguru Nagar Low Collage,Pune Station Sassoon Road,8,07:10,21:35
+352,352UP,UP,Standard,Pune Station Sassoon Road,Rajguru Nagar Low Collage,8,05:45,18:40
+353,353DOWN,DOWN,Standard,Shikrapur Phata,Chakan Ambethan Chowk,20,06:45,21:40
+353,353UP,UP,Standard,Chakan Ambethan Chowk,Shikrapur Phata,20,05:05,19:45
+353A,353ADOWN,DOWN,Standard,Shikrapur Phata,Bhosari Chakan Road,73,08:00,20:00
+353A,353AUP,UP,Standard,Bhosari Chakan Road,Shikrapur Phata,73,08:00,20:00
+354,354DOWN,DOWN,Standard,Pimprigaon,Marketyard Depot,20,05:15,21:00
+354,354UP,UP,Standard,Marketyard Depot,Pimprigaon,20,07:00,22:50
+355,355DOWN,DOWN,Standard,Nageshwar Vidyalaya Chikhli,Radha Hotel,66,05:40,21:45
+355,355UP,UP,Standard,Radha Hotel,Nageshwar Vidyalaya Chikhli,67,05:30,22:40
+355A,355ADOWN,DOWN,Standard,Nageshwar Vidyalaya Chikhli,Radha Hotel,20,06:45,20:35
+355A,355AUP,UP,Standard,Radha Hotel,Nageshwar Vidyalaya Chikhli,30,05:25,22:30
+355B,355BDOWN,DOWN,Standard,Nageshwar Vidyalaya Chikhli,Radha Hotel,73,08:00,20:00
+355B,355BUP,UP,Standard,Radha Hotel,Nageshwar Vidyalaya Chikhli,73,08:00,20:00
+355D,355DDOWN,DOWN,Standard,Chikhli,Nigdi Tilak Chowk,73,08:00,20:00
+355D,355DUP,UP,Standard,Nigdi Tilak Chowk,Chikhali,73,08:00,20:00
+355M,355MDOWN,DOWN,Standard,Nageshwar Vidyalaya Chikhli,Dange Chowk,6,08:55,20:45
+355M,355MUP,UP,Standard,Dange Chowk,Nageshwar Vidyalaya Chikhli,8,08:05,22:20
+356,356DOWN,DOWN,Standard,Sector no. 12 PM Awas Yojana Bhosari,Pimpri Chowk Metro Station,9,06:30,20:40
+356,356UP,UP,Standard,Pimpri Chowk Metro Station,Sector no. 12 PM Awas Yojana Bhosari,9,05:50,19:50
+356A,356ADOWN,DOWN,Standard,Sector no. 12 PM Awas Yojana Bhosari,Bhosari Terminal,73,08:00,20:00
+356A,356AUP,UP,Standard,Bhosari Terminal,Sector no. 12 PM Awas Yojana Bhosari,73,08:00,20:00
+357,357DOWN,DOWN,Standard,Bhosari Terminal,Pune Station Sassoon Road,58,05:45,22:30
+357,357UP,UP,Standard,Pune Station Sassoon Road,Bhosari Terminal,62,04:50,22:00
+358,358DOWN,DOWN,Standard,Rajguru Nagar Low Collage,Bhosari Chakan Road,69,05:50,23:40
+358,358UP,UP,Standard,Bhosari Chakan Road,Rajguru Nagar Low Collage,68,04:30,22:45
+358A,358ADOWN,DOWN,Standard,Bhamchandra Vidhyalay Vasuli,Bhosari Chakan Road,24,06:20,18:05
+358A,358AUP,UP,Standard,Bhosari Chakan Road,Bhamchandra Vidhyalay Vasuli,48,04:45,21:10
+358B,358BDOWN,DOWN,Standard,Chakan Ambethan Chowk,Bhosari Chakan Road,73,08:00,20:00
+358B,358BUP,UP,Standard,Bhosari Chakan Road,Chakan Ambethan Chowk,73,08:00,20:00
+359A,359ADOWN,DOWN,Standard,Rajguru Nagar Low Collage,Pimplegurav,4,06:15,20:05
+359A,359AUP,UP,Standard,Pimplegurav,Rajguru Nagar Low Collage,4,05:00,18:00
+360,360DOWN,DOWN,Standard,Bajirao Padale Chowk Mhalunge,Alandi,48,06:30,23:15
+360,360UP,UP,Standard,Alandi,Bajirao Padale Chowk Mhalunge,45,04:40,20:45
+360A,360ADOWN,DOWN,Standard,Aundhgaon,Alandi,3,08:20,16:30
+360A,360AUP,UP,Standard,Alandi,Aundhgaon,5,06:50,18:30
+360B,360BDOWN,DOWN,Standard,Zilla Parishad School Chande,Balewadi Stadium Radha Chowk,73,08:00,20:00
+360B,360BUP,UP,Standard,Balewadi Stadium Radha Chowk,Zilla Parishad School Chande,73,08:00,20:00
+360C,360CDOWN,DOWN,Standard,Balewadi Stadium Radha Chowk,Alandi,73,08:00,20:00
+360C,360CUP,UP,Standard,Alandi,Balewadi Stadium Radha Chowk,73,08:00,20:00
+360D,360DDOWN,DOWN,Standard,Zilla Parishad School Chande,Balewadi Stadium Radha Chowk,73,08:00,20:00
+360D,360DUP,UP,Standard,Balewadi Stadium Radha Chowk,Zilla Parishad School Chande,73,08:00,20:00
+361,361DOWN,DOWN,Standard,Bhosari Pmt Chowk,Alandi,71,05:20,22:05
+361,361UP,UP,Standard,Alandi,Bhosari Pmt Chowk,79,05:00,22:45
+362,362DOWN,DOWN,Standard,Ycm Hospital,Alandi,6,05:20,20:35
+362,362UP,UP,Standard,Alandi,Ycm Hospital,6,07:45,21:30
+362A,362ADOWN,DOWN,Standard,Ycm Hospital,Alandi,73,08:00,20:00
+362A,362AUP,UP,Standard,Alandi,Ycm Hospital,73,08:00,20:00
+363,363DOWN,DOWN,Standard,Samir Lawns Ravet,Dr. Babasaheb Ambedkar Chowk Pimpri Road,46,06:10,22:30
+363,363UP,UP,Standard,Dr. Babasaheb Ambedkar Chowk Pimpri Road,Samir Lawns Ravet,48,05:20,22:30
+363A,363ADOWN,DOWN,Standard,Datta Nagar Kiwale,Dr. Babasaheb Ambedkar Chowk Pimpri Road,73,08:00,20:00
+363A,363AUP,UP,Standard,Dr. Babasaheb Ambedkar Chowk Pimpri Road,Datta Nagar Kiwale,73,08:00,20:00
+363C,363CDOWN,DOWN,Standard,Samir Lawns Ravet,Nigdi Pawale Chowk,73,08:00,20:00
+363C,363CUP,UP,Standard,Nigdi Pawale Chowk,Samir Lawns Ravet,73,08:00,20:00
+363D,363DDOWN,DOWN,Standard,Datta Nagar Kiwale,Nigdi Pawale Chowk,73,08:00,20:00
+363D,363DUP,UP,Standard,Nigdi Pawale Chowk,Datta Nagar Kiwale,73,08:00,20:00
+363E,363EDOWN,DOWN,Standard,Nigdi Bhakti Shakti Stand,Dr. Babasaheb Ambedkar Chowk Pimpri Road,73,08:00,20:00
+363E,363EUP,UP,Standard,Dr. Babasaheb Ambedkar Chowk Pimpri Road,Nigdi Bhakti Shakti Stand,73,08:00,20:00
+364,364DOWN,DOWN,Standard,Chakan Ambethan Chowk,Alandi,5,08:00,19:10
+364,364UP,UP,Standard,Alandi,Chakan Ambethan Chowk,7,06:10,20:40
+365,365DOWN,DOWN,Standard,Mukai Chowk,Nigdi Pawale Chowk,22,06:30,22:45
+365,365UP,UP,Standard,Nigdi Pawale Chowk,Mukai Chowk,19,06:00,20:35
+365A,365ADOWN,DOWN,Standard,IIT Campus Nanoli,Nigdi Pawale Chowk,73,08:00,20:00
+365A,365AUP,UP,Standard,Nigdi Pawale Chowk,IIT Campus Nanoli,73,08:00,20:00
+366,366DOWN,DOWN,Standard,Nigdi Bhakti Shakti,Pune Station Depot,24,00:05,23:20
+366,366UP,UP,Standard,Pune Station Depot,Nigdi Bhakti Shakti,24,05:05,22:50
+367,367DOWN,DOWN,Standard,Mukai Chowk,Bhosari Gavhane Vasti,30,06:15,22:05
+367,367UP,UP,Standard,Bhosari Gavhane Vasti,Mukai Chowk,30,05:00,20:50
+367M,367MDOWN,DOWN,Standard,Mukai Chowk,Bhosari Gavhane Vasti,6,08:30,22:25
+367M,367MUP,UP,Standard,Bhosari Gavhane Vasti,Mukai Chowk,6,07:15,21:10
+368,368DOWN,DOWN,Standard,Lonavala Railway Station,Nigdi Pawale Chowk,19,06:15,22:15
+368,368UP,UP,Standard,Nigdi Pawale Chowk,Lonavala Railway Station,19,05:30,19:45
+369,369DOWN,DOWN,Standard,Bhamchandra Vidhyalay Vasuli,Nigdi Tilak Chowk,45,01:00,23:30
+369,369UP,UP,Standard,Nigdi Tilak Chowk,Bhamchandra Vidhyalay Vasuli,44,04:45,22:00
+369A,369ADOWN,DOWN,Standard,Karanj Vihire,Nigdi Tilak Chowk,73,08:00,20:00
+369A,369AUP,UP,Standard,Nigdi Tilak Chowk,Karanj Vihire,73,08:00,20:00
+370,370DOWN,DOWN,Standard,Davdigaon,Bhosari Chakan Road,3,07:50,16:05
+370,370UP,UP,Standard,Bhosari Chakan Road,Davdigaon,2,10:10,14:20
+371,371DOWN,DOWN,Standard,Takve Bhoyregaon,Nigdi Pawale Chowk,4,06:50,20:25
+371,371UP,UP,Standard,Nigdi Pawale Chowk,Takve Bhoyregaon,4,05:20,18:40
+372,372DOWN,DOWN,Standard,Megapolis Phase 3,Nigdi Bhakti Shakti Stand,86,00:30,23:30
+372,372UP,UP,Standard,Nigdi Bhakti Shakti Stand,Megapolis Phase 3,92,05:00,23:30
+372M,372MDOWN,DOWN,Standard,Megapolis Phase 3,Nigdi Bhakti Shakti Stand,3,08:25,15:10
+372M,372MUP,UP,Standard,Nigdi Bhakti Shakti Stand,Megapolis Phase 3,4,07:05,16:25
+373,373DOWN,DOWN,Standard,Neilsoft Company infosys Phase 3,Sangvi Vasantdada Putala,4,06:00,16:50
+373,373UP,UP,Standard,Sangvi Vasantdada Putala,Neilsoft Company infosys Phase 3,5,07:20,18:15
+374,374DOWN,DOWN,Standard,Virbaba Chowk Sai Nagar,Nigdi Pawale Chowk,37,06:20,21:50
+374,374UP,UP,Standard,Nigdi Pawale Chowk,Virbaba Chowk Sai Nagar,47,05:40,22:35
+374A,374ADOWN,DOWN,Standard,Gahunjegaon,Nigdi Pawale Chowk,16,06:45,21:30
+374A,374AUP,UP,Standard,Nigdi Pawale Chowk,Gahunjegaon,20,06:00,22:45
+375,375DOWN,DOWN,Standard,Neilsoft Company infosys Phase 3,Nigdi Pawale Chowk,12,06:10,23:20
+375,375UP,UP,Standard,Nigdi Pawale Chowk,Neilsoft Company infosys Phase 3,12,05:45,21:15
+375B,375BDOWN,DOWN,Standard,Neilsoft Company infosys Phase 3,Radha Hotel,73,08:00,20:00
+375B,375BUP,UP,Standard,Radha Hotel,Neilsoft Company infosys Phase 3,73,08:00,20:00
+375C,375CDOWN,DOWN,Standard,Neilsoft Company infosys Phase 3,Maan Depot,73,08:00,20:00
+375C,375CUP,UP,Standard,Maan Depot,Neilsoft Company infosys Phase 3,73,08:00,20:00
+376,376DOWN,DOWN,Standard,Pimprigaon,Ma Na Pa Main Stand,8,07:00,19:20
+376,376UP,UP,Standard,Ma Na Pa Main Stand,Pimprigaon,12,05:45,21:10
+376A,376ADOWN,DOWN,Standard,Sant Tukaram Maharaj Krida Sankul Dehugaon,Shewalewadi Depot,6,09:30,20:45
+376A,376AUP,UP,Standard,Shewalewadi Depot,Sant Tukaram Maharaj Krida Sankul Dehugaon,11,00:15,22:30
+377,377DOWN,DOWN,Standard,Ghotawade Phata,Dr. Babasaheb Ambedkar Chowk Pimpri Road,73,08:00,20:00
+377,377UP,UP,Standard,Dr. Babasaheb Ambedkar Chowk Pimpri Road,Ghotawade Phata,73,08:00,20:00
+379,379DOWN,DOWN,Standard,Nighoje Gaon,Nigdi Pawale Chowk,23,06:00,22:35
+379,379UP,UP,Standard,Nigdi Pawale Chowk,Nighoje Gaon,23,05:05,21:35
+380,380DOWN,DOWN,Standard,Hinjawadi Maan Phase 3,Bhosari Terminal,5,08:05,19:45
+380,380UP,UP,Standard,Bhosari Terminal,Hinjawadi Maan Phase 3,5,06:45,17:45
+381,381DOWN,DOWN,Standard,Megapolis Phase 3,Nageshwar Vidyalaya Chikhli,44,06:45,21:35
+381,381UP,UP,Standard,Nageshwar Vidyalaya Chikhli,Megapolis Phase 3,46,05:30,22:00
+383,383DOWN,DOWN,Standard,Chandkhed,Sangvi Vasantdada Putala,14,06:10,22:00
+383,383UP,UP,Standard,Sangvi Vasantdada Putala,Chandkhed,16,05:00,21:20
+383A,383ADOWN,DOWN,Standard,Chandkhed,Dange Chowk,73,08:00,20:00
+383A,383AUP,UP,Standard,Dange Chowk,Chandkhed,73,08:00,20:00
+383C,383CDOWN,DOWN,Standard,Megapolis Phase 3,Sangvi Vasantdada Putala,73,08:00,20:00
+383C,383CUP,UP,Standard,Sangvi Vasantdada Putala,Megapolis Phase 3,73,08:00,20:00
+384RING,384RING,RING,Ring,Chakan Ambethan Chowk,Chakan Ambethan Chowk,73,08:00,20:00
+385RING,385RING,RING,Ring,Chakan Ambethan Chowk,Chakan Ambethan Chowk,35,05:40,20:40
+387,387DOWN,DOWN,Standard,Siddhanta College Sudumbare,Bhosari Chakan Road,5,06:15,16:45
+387,387UP,UP,Standard,Bhosari Chakan Road,Siddhanta College Sudumbare,6,05:15,18:20
+388,388DOWN,DOWN,Standard,Dighi,Bhosari Pmt Chowk,13,08:35,18:40
+388,388UP,UP,Standard,Bhosari Pmt Chowk,Dighi,14,08:15,19:00
+AP2,AP2DOWN,DOWN,Prefixed,Upper Depot,Katraj Kondhwa Road,33,06:00,20:55
+AP2,AP2UP,UP,Prefixed,Katraj Kondhwa Road,Upper Depot,33,06:30,21:25
+B1,B1DOWN,DOWN,Prefixed,Dighi,Nashik Phata Metro Station,73,08:00,20:00
+B1,B1UP,UP,Prefixed,Nashik Phata Metro Station,Dighi,73,08:00,20:00
+B1A,B1ADOWN,DOWN,Prefixed,Dighi,Bhosari Pmt Chowk,73,08:00,20:00
+B1A,B1AUP,UP,Prefixed,Bhosari Pmt Chowk,Dighi,73,08:00,20:00
+B2,B2DOWN,DOWN,Prefixed,DY Patil College Charholi,Alandi,8,07:30,18:45
+B2,B2UP,UP,Prefixed,Alandi,DY Patil College Charholi,8,06:55,18:00
+H11,H11DOWN,DOWN,Prefixed,Sanket Vihar Lane No 18,Hadapsar Gadital,33,06:40,22:30
+H11,H11UP,UP,Prefixed,Hadapsar Gadital,Sanket Vihar Lane No 18,33,06:00,21:10
+H11A,H11ADOWN,DOWN,Prefixed,Adarshnagar JSPM School,Hadapsar Gadital,73,08:00,20:00
+H11A,H11AUP,UP,Prefixed,Hadapsar Gadital,Adarshnagar JSPM School,73,08:00,20:00
+H3,H3DOWN,DOWN,Prefixed,Saswad Road Railway Station,Mantri Market Hadapsar,28,06:40,22:00
+H3,H3UP,UP,Prefixed,Mantri Market Hadapsar,Saswad Road Railway Station,28,06:10,21:30
+H8,H8DOWN,DOWN,Prefixed,Fursungi,Hadapsar Gadital,108,06:05,22:30
+H8,H8UP,UP,Prefixed,Hadapsar Gadital,Fursungi,107,05:35,21:55
+H9,H9DOWN,DOWN,Prefixed,Manjari Budruk,Hadapsar Gadital Solapur Road,95,06:00,22:20
+H9,H9UP,UP,Prefixed,Hadapsar Gadital Solapur Road,Manjari Budruk,94,05:20,21:40
+K11,K11DOWN,DOWN,Prefixed,Katraj,Jambhulwadi,21,06:35,20:40
+K11,K11UP,UP,Prefixed,Jambhulwadi,Katraj,26,06:10,21:50
+K11A,K11ADOWN,DOWN,Prefixed,Katraj,Kolewadi,73,08:00,20:00
+K11A,K11AUP,UP,Prefixed,Kolewadi,Katraj,73,08:00,20:00
+K11B,K11BDOWN,DOWN,Prefixed,Katraj,Ambegaon Khurd Maruti Mandir,73,08:00,20:00
+K11B,K11BUP,UP,Prefixed,Ambegaon Khurd Maruti Mandir,Katraj,73,08:00,20:00
+K12,K12DOWN,DOWN,Prefixed,Katraj,Abhinav Collage Narhe,32,05:50,22:50
+K12,K12UP,UP,Prefixed,Abhinav Collage Narhe,Katraj,33,06:25,22:20
+K12A,K12ADOWN,DOWN,Prefixed,Katraj,Nandanvan City Narhe,9,07:10,22:20
+K12A,K12AUP,UP,Prefixed,Nandanvan City Narhe,Katraj,9,06:25,21:00
+K13,K13DOWN,DOWN,Prefixed,Katraj,JSPM College Narhegaon,12,06:45,20:15
+K13,K13UP,UP,Prefixed,JSPM College Narhegaon,Katraj,14,06:20,20:55
+K14,K14DOWN,DOWN,Prefixed,Gujarwadi,Katraj,32,06:50,21:55
+K14,K14UP,UP,Prefixed,Katraj,Gujarwadi,32,06:25,21:30
+K16,K16DOWN,DOWN,Prefixed,Yewalewadi,Katraj,27,06:30,21:35
+K16,K16UP,UP,Prefixed,Katraj Kondhwa Road,Yewalewadi,28,06:00,21:05
+K18,K18DOWN,DOWN,Prefixed,Katraj,Waghjai Nagar Shivaji Chowk,18,06:00,21:35
+K18,K18UP,UP,Prefixed,Waghjai Nagar Shivaji Chowk,Katraj,18,06:25,22:00
+K21RING,K21RING,RING,Ring,Vanaj  Metro Station,Vanaj  Metro Station,10,08:00,17:50
+K7,K7DOWN,DOWN,Prefixed,Sneha Vihar Dangat Patil Nagar,Deccan Gymkhana,6,08:20,20:10
+K7,K7UP,UP,Prefixed,Deccan Gymkhana,Sneha Vihar Dangat Patil Nagar,7,07:50,20:35
+K7A,K7ADOWN,DOWN,Prefixed,Sneha Vihar Dangat Patil Nagar,Kothrud Stand,73,08:00,20:00
+K7A,K7AUP,UP,Prefixed,Kothrud Stand,Sneha Vihar Dangat Patil Nagar,73,08:00,20:00
+METRO SHUTTLE 13,Metro Shuttle 13DOWN,DOWN,Metro Shuttle,Swargate,Upper Depot,9,08:00,18:30
+METRO SHUTTLE 13,Metro Shuttle 13UP,UP,Metro Shuttle,Upper Depot,Swargate,10,07:00,19:10
+METRO SHUTTLE 17,Metro Shuttle 17DOWN,DOWN,Metro Shuttle,Shivaji Nagar Civil Court Metro Station,Hadapsar Gadital,20,06:50,19:55
+METRO SHUTTLE 17,Metro Shuttle 17UP,UP,Metro Shuttle,Hadapsar Gadital,Shivaji Nagar Civil Court Metro Station,24,05:40,21:40
+METRO SHUTTLE 2,Metro Shuttle 2DOWN,DOWN,Metro Shuttle,Ganpati Matha,Deccan Gymkhana,14,08:25,19:50
+METRO SHUTTLE 2,Metro Shuttle 2UP,UP,Metro Shuttle,Deccan Gymkhana,Ganpati Matha,14,07:45,19:05
+METRO SHUTTLE 20,Metro Shuttle 20DOWN,DOWN,Metro Shuttle,PANCHSHIL TOWERS E VON GATE NO. 2 Kharadi,Ramwadi Metro Station,18,06:30,21:30
+METRO SHUTTLE 20,Metro Shuttle 20UP,UP,Metro Shuttle,Ramwadi Metro Station,PANCHSHIL TOWERS E VON GATE NO. 2 Kharadi,18,05:30,20:45
+METRO SHUTTLE 20A,Metro Shuttle 20ADOWN,DOWN,Metro Shuttle,Ramwadi Metro Station,Bhekrai Nagar,73,08:00,20:00
+METRO SHUTTLE 20A,Metro Shuttle 20AUP,UP,Metro Shuttle,Bhekrai Nagar,Ramwadi Metro Station,73,08:00,20:00
+METRO SHUTTLE 22,Metro Shuttle 22DOWN,DOWN,Metro Shuttle,Kalyani Nagar Metro Station,Hadapsar Gadital,73,08:00,20:00
+METRO SHUTTLE 22,Metro Shuttle 22UP,UP,Metro Shuttle,Hadapsar Gadital,Kalyani Nagar Metro Station,73,08:00,20:00
+METRO SHUTTLE 3,Metro Shuttle 3DOWN,DOWN,Metro Shuttle,Sutardara,Ganpati Matha,6,08:10,19:20
+METRO SHUTTLE 3,Metro Shuttle 3UP,UP,Metro Shuttle,Ganpati Matha,Sutardara,7,07:20,20:10
+METRO SHUTTLE 31,Metro Shuttle 31DOWN,DOWN,Metro Shuttle,Wakad Chowk Metro Station,Pimpri Chowk Metro Station,29,06:10,21:55
+METRO SHUTTLE 31,Metro Shuttle 31UP,UP,Metro Shuttle,Pimpri Chowk Metro Station,Wakad Chowk Metro Station,33,05:45,23:35
+METRO SHUTTLE 31A,Metro Shuttle 31ADOWN,DOWN,Metro Shuttle,Nigdi Bhakti Shakti Stand,Pimpri Road,73,08:00,20:00
+METRO SHUTTLE 31A,Metro Shuttle 31AUP,UP,Metro Shuttle,Pimpri Road,Nigdi Bhakti Shakti Stand,73,08:00,20:00
+METRO SHUTTLE 32,Metro Shuttle 32DOWN,DOWN,Metro Shuttle,Nigdi Bhakti Shakti,Nashik Phata,6,09:00,18:45
+METRO SHUTTLE 32,Metro Shuttle 32UP,UP,Metro Shuttle,Nashik Phata Metro Station,Nigdi Bhakti Shakti,6,08:15,18:00
+METRO SHUTTLE 33,Metro Shuttle 33DOWN,DOWN,Metro Shuttle,Dighi,Nashik Phata Metro Station,73,08:00,20:00
+METRO SHUTTLE 33,Metro Shuttle 33UP,UP,Metro Shuttle,Nashik Phata Metro Station,Dighi,73,08:00,20:00
+METRO SHUTTLE 4,Metro Shuttle 4DOWN,DOWN,Metro Shuttle,Swargate,Taljai Pathar,12,06:30,20:00
+METRO SHUTTLE 4,Metro Shuttle 4UP,UP,Metro Shuttle,Taljai Pathar,Swargate,14,06:00,20:30
+METRO SHUTTLE 41,Metro Shuttle 41DOWN,DOWN,Metro Shuttle,Gangaramwadi Circul,Neilsoft Company infosys Phase 3,34,07:05,22:00
+METRO SHUTTLE 41,Metro Shuttle 41UP,UP,Metro Shuttle,Neilsoft Company infosys Phase 3,TCS Maan Metro Station Hinjewadi,38,06:45,22:20
+METRO SHUTTLE 42,Metro Shuttle 42DOWN,DOWN,Metro Shuttle,Hinjawadi Maan Phase 3,Bajirao Padale Chowk Mhalunge,19,06:25,22:35
+METRO SHUTTLE 42,Metro Shuttle 42UP,UP,Metro Shuttle,Bajirao Padale Chowk Mhalunge,Chatrapati ShivajiMaharaj Chowk Hinjawadi Metro Station,21,06:00,23:00
+METRO SHUTTLE 43,Metro Shuttle 43DOWN,DOWN,Metro Shuttle,Podar International School Bhoirwadi,TCS Maan Metro Station Hinjewadi,20,06:50,21:50
+METRO SHUTTLE 43,Metro Shuttle 43UP,UP,Metro Shuttle,TCS Maan Metro Station Hinjewadi,Podar International School Bhoirwadi,22,06:30,22:10
+METRO SHUTTLE 44,Metro Shuttle 44DOWN,DOWN,Metro Shuttle,Chatrapati ShivajiMaharaj Chowk Hinjawadi Metro Station,Indira Vidhyapeeth Tathawade,73,08:00,20:00
+METRO SHUTTLE 44,Metro Shuttle 44UP,UP,Metro Shuttle,Indira Vidhyapeeth Tathawade,Chatrapati ShivajiMaharaj Chowk Hinjawadi Metro Station,73,08:00,20:00
+METRO SHUTTLE 45,Metro Shuttle 45DOWN,DOWN,Metro Shuttle,Padmbhushan Chowk Metro Station,Koyte Vasti,30,06:35,21:35
+METRO SHUTTLE 45,Metro Shuttle 45UP,UP,Metro Shuttle,Koyte Vasti,Padmbhushan Chowk Metro Station,36,06:00,22:15
+METRO SHUTTLE 46,Metro Shuttle 46DOWN,DOWN,Metro Shuttle,Lavale phata,TCS Maan Metro Station Hinjewadi,24,06:30,21:50
+METRO SHUTTLE 46,Metro Shuttle 46UP,UP,Metro Shuttle,TCS Maan Metro Station Hinjewadi,Lavle phata,24,05:40,20:55
+METRO SHUTTLE 46A,Metro Shuttle 46ADOWN,DOWN,Metro Shuttle,Lavale phata,Mitcon Metro Station Balewadi,73,08:00,20:00
+METRO SHUTTLE 46A,Metro Shuttle 46AUP,UP,Metro Shuttle,Mitcon Metro Station Balewadi,Lavle phata,73,08:00,20:00
+METRO SHUTTLE 47,Metro Shuttle 47DOWN,DOWN,Metro Shuttle,Chatrapati ShivajiMaharaj Chowk Hinjawadi Metro Station,Blue Ritz Society Circle,20,06:50,22:20
+METRO SHUTTLE 47,Metro Shuttle 47UP,UP,Metro Shuttle,Blue Ritz Society Circle,Chatrapati ShivajiMaharaj Chowk Hinjawadi Metro Station,22,06:30,22:40
+METRO SHUTTLE 48,Metro Shuttle 48DOWN,DOWN,Metro Shuttle,Mitcon Metro Station Balewadi,Khadki Bazar,12,06:55,20:20
+METRO SHUTTLE 48,Metro Shuttle 48UP,UP,Metro Shuttle,Khadki Bazar,Mitcon Metro Station Balewadi,16,06:05,21:50
+METRO SHUTTLE 49,Metro Shuttle 49DOWN,DOWN,Metro Shuttle,Embassy TechZone Parking,Wipro Circle Hinjewadi Phase 2 Metro Station,24,06:45,21:00
+METRO SHUTTLE 49,Metro Shuttle 49UP,UP,Metro Shuttle,Wipro Circle Hinjewadi Phase 2 Metro Station,Embassy TechZone Parking,26,06:30,21:15
+METRO SHUTTLE 49A,Metro Shuttle 49ADOWN,DOWN,Metro Shuttle,Embassy TechZone Parking,Radha Hotel,73,08:00,20:00
+METRO SHUTTLE 49A,Metro Shuttle 49AUP,UP,Metro Shuttle,Radha Hotel,Embassy TechZone Parking,73,08:00,20:00
+METRO SHUTTLE 50,Metro Shuttle 50DOWN,DOWN,Metro Shuttle,Zilla Parishad School Chande,Mitcon Metro Station Balewadi,20,06:40,21:40
+METRO SHUTTLE 50,Metro Shuttle 50UP,UP,Metro Shuttle,Mitcon Metro Station Balewadi,Zilla Parishad School Chande,24,06:05,22:20
+METRO SHUTTLE 51,Metro Shuttle 51DOWN,DOWN,Metro Shuttle,Indira Vidhyapeeth Tathawade,Joy vila Society Maan,41,06:30,22:00
+METRO SHUTTLE 51,Metro Shuttle 51UP,UP,Metro Shuttle,Joy vila Society Maan,Indira Vidhyapeeth Tathawade,46,05:50,22:20
+METRO SHUTTLE 52,Metro Shuttle 52DOWN,DOWN,Metro Shuttle,Wakad Chowk Metro Station,Chinchwadgaon,16,06:45,20:15
+METRO SHUTTLE 52,Metro Shuttle 52UP,UP,Metro Shuttle,Chinchwadgaon,Wakad Chowk Metro Station,20,06:00,21:30
+METRO SHUTTLE 53,Metro Shuttle 53DOWN,DOWN,Metro Shuttle,Wakad Chowk Metro Station,Pimplegurav,20,06:45,22:15
+METRO SHUTTLE 53,Metro Shuttle 53UP,UP,Metro Shuttle,Pimplegurav,Wakad Chowk Metro Station,24,06:00,23:00
+METRO SHUTTLE 54,Metro Shuttle 54DOWN,DOWN,Metro Shuttle,Wakad Chowk Metro Station,Pimplegurav,16,06:30,21:00
+METRO SHUTTLE 54,Metro Shuttle 54UP,UP,Metro Shuttle,Pimplegurav,Wakad Chowk Metro Station,20,05:45,21:45
+METRO SHUTTLE 55,Metro Shuttle 55DOWN,DOWN,Metro Shuttle,Mamurdi Gaon,Wakad Chowk Metro Station,18,06:55,20:05
+METRO SHUTTLE 55,Metro Shuttle 55UP,UP,Metro Shuttle,Wakad Chowk Metro Station,Mamurdi Gaon,24,06:00,21:25
+METRO SHUTTLE 56,Metro Shuttle 56DOWN,DOWN,Metro Shuttle,Akurdi Railway Station,Wakad Chowk Metro Station,12,07:00,20:30
+METRO SHUTTLE 56,Metro Shuttle 56UP,UP,Metro Shuttle,Wakad Chowk Metro Station,Akurdi Railway Station,16,06:10,21:50
+N14,N14DOWN,DOWN,Prefixed,Symbiosis College Kivale,Chinchwadgaon,7,07:15,21:00
+N14,N14UP,UP,Prefixed,Chinchwadgaon,Symbiosis College Kivale,7,06:30,20:00
+N15,N15DOWN,DOWN,Prefixed,Rupee Nagar,Nigdi Pawale Chowk,21,06:20,21:45
+N15,N15UP,UP,Prefixed,Nigdi Pawale Chowk,Rupee Nagar,21,06:00,21:25
+N16,N16DOWN,DOWN,Prefixed,Nageshwar Vidyalaya Chikhli,Akurdi Khandoba Maal,5,07:30,12:00
+N16,N16UP,UP,Prefixed,Akurdi Khandoba Maal,Nageshwar Vidyalaya Chikhli,5,07:00,11:30
+P13,P13DOWN,DOWN,Prefixed,Walhekarwadi,Pimpri Chowk Metro Station,6,07:00,18:25
+P13,P13UP,UP,Prefixed,Pimpri Chowk Metro Station,Walhekarwadi,7,06:15,19:10
+RATRANI 1,Ratrani 1DOWN,DOWN,Ratrani,Mariaai Gate Navin St Stand,Katraj,4,01:00,23:30
+RATRANI 1,Ratrani 1UP,UP,Ratrani,Katraj,Mariaai Gate Navin St Stand,4,00:15,22:40
+RATRANI 2,Ratrani 2DOWN,DOWN,Ratrani,Pune Station Moledina Stand,Katraj,4,01:20,23:50
+RATRANI 2,Ratrani 2UP,UP,Ratrani,Katraj,Pune Station Moledina Stand,5,00:30,23:00
+RATRANI 3,Ratrani 3DOWN,DOWN,Ratrani,Hadapsar Gadital,Swargate,4,01:15,23:55
+RATRANI 3,Ratrani 3UP,UP,Ratrani,Swargate,Hadapsar Gadital,5,00:40,23:15
+RATRANI 4,Ratrani 4DOWN,DOWN,Ratrani,Pune Station St. Helena'S Stand,Hadapsar Gadital,3,01:00,23:50
+RATRANI 4,Ratrani 4UP,UP,Ratrani,Hadapsar Gadital,Pune Station St. Helena'S Stand,4,00:20,23:10
+RATRANI 5,Ratrani 5DOWN,DOWN,Ratrani,Hadapsar Railway Station Mundhwa,Pune Station Moledina Stand,4,00:30,23:00
+RATRANI 5,Ratrani 5UP,UP,Ratrani,Pune Station Moledina Stand,Hadapsar Railway Station Mundhwa,4,01:20,23:45
+RATRANI 6,Ratrani 6DOWN,DOWN,Ratrani,Bhakti Shakti Stand,Pune Station Moledina Stand,3,00:30,04:30
+RATRANI 6,Ratrani 6UP,UP,Ratrani,Pune Station Moledina Stand,Bhakti Shakti Stand,3,01:30,23:30
+RATRANI 7,Ratrani 7DOWN,DOWN,Ratrani,Nda 10 No. Gate,Pune Station Moledina Stand,3,01:45,23:00
+RATRANI 7,Ratrani 7UP,UP,Ratrani,Pune Station Moledina Stand,Nda 10 No. Gate,3,00:30,21:30
+RATRANI 9,Ratrani 9DOWN,DOWN,Ratrani,Kesnand Phata Wagholi,Pune Station Moledina Road,2,00:50,03:05
+RATRANI 9,Ratrani 9UP,UP,Ratrani,Pune Station Moledina Road,Wagholi Kesnand Phata,3,00:00,04:00
+YATRA 40,Yatra 40DOWN,DOWN,Yatra,Mandai Metro station,Taljai Mandir,73,08:00,20:00
+YATRA 40,Yatra 40UP,UP,Yatra,Taljai Mandir,Mandai Metro station,73,08:00,20:00
+YATRA 45,Yatra 45DOWN,DOWN,Yatra,Dhamma Vinaya Monastery Phata,Karve Nagar,73,08:00,20:00
+YATRA 45,Yatra 45UP,UP,Yatra,Karve Nagar,Dhamma Vinaya Monastery Phata,73,08:00,20:00
